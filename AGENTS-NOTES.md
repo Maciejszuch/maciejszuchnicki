@@ -2,7 +2,7 @@
 
 PR: https://github.com/Maciejszuch/maciejszuchnicki/pull/1  
 Brief: `/cursor/stores/self/internal/apple-style-redesign.md`  
-Last updated: 2026-12-01 · **Lane 1 Apple foundation** (+ Lane 3 sibling landed)
+Last updated: 2026-12-01 · **Lane 2 Apple Work/Products**
 
 ## Craft bar (all lanes)
 
@@ -19,7 +19,7 @@ Apple.com product-page + HIG craft on a **sterile dark** surface. Calm precision
 | Lane | Owns | Status |
 | --- | --- | --- |
 | **1** | Global tokens, thin frosted sticky nav, hero (Maciej photo + Apple-scale type), shared **tile** foundation, this file’s craft bar | **DONE** |
-| **2** | Work + Products tiles + logos (SelectMEP, BuildFlo, Amber, MEP Bank, stealth) | IN PROGRESS (sibling) |
+| **2** | Work + Products tiles + logos (SelectMEP, BuildFlo, Amber, MEP Bank, stealth) | **DONE** — Apple full-width one-idea tiles |
 | **3** | LinkedIn light cards + Contact tiles | **DONE** (sibling Apple pass) |
 | **4 / QA** | Screenshots + `full-page-desktop.png` @ 1440 (reveals forced) + Pages redeploy verify | Pending after L2 |
 
@@ -69,14 +69,22 @@ LinkedIn-local (Lane 3): panel `#f3f2ef`, card `#fff`, hashtag `#0a66c2` — do 
 4. Shared `.tile*` foundation; manifesto + about remapped onto tiles (copy unchanged).
 5. Did **not** rewrite Work / Products / LinkedIn / Contact section markup (Lanes 2–3).
 
+## Lane 2 decisions
+
+1. Work + Products consume Lane 1 `.tile` / `.tile-title` / `.tile-eyebrow` / `.tile-lede` / `.text-link-more` / pill `.btn`.
+2. Full-width one-idea bands: centred copy → full-bleed `.product-media` (uses `--radius-tile` on top only).
+3. Badges: BuildFlo In testing + Join waitlist; Amber Testing/Beta; MEP Bank Building; stealth Building in stealth (locked).
+4. Real logos in-repo; logo strip under Products head; SelectMEP employer mark + Learn more ›.
+5. No Apple trademarks. Did not touch header/hero/` :root` / LinkedIn / Contact.
+
 ## Lane 3 notes (sibling)
 
 LinkedIn head + Contact retiled — large tight headlines, centred sparse chrome, `maciej@coppernova.co.uk` hero mailto, › text-links. Light LinkedIn cards/posts/counts unchanged.
 
 ## Handoffs
 
-- Lane 2: consume `:root`, `.tile*`, `.btn`, `.text-link-more`; avoid rewriting header/hero/` :root`.
 - Lane 4: shoot after L2 lands; redeploy Pages; verify https://maciejszuch.github.io/maciejszuchnicki/ (no CNAME).
+- Screenshots (Lane 2 draft): `/cursor/stores/self/media/lane2-*.png`
 
 ## Changelog
 
@@ -84,3 +92,4 @@ LinkedIn head + Contact retiled — large tight headlines, centred sparse chrome
 - **2026-12-01 — BuildFlo logo:** BF monogram lockup (no wrong circular mark / light well).
 - **2026-12-01 — Lane 3 Apple:** LinkedIn + Contact tiles (sibling).
 - **2026-12-01 — Lane 1 Apple:** tokens + thin frost nav + Apple-scale hero + tile foundation; Lane 1 **DONE**.
+- **2026-12-01 — Lane 2 Apple:** Work + Products full-width one-idea tiles on Lane 1 foundation; badges + waitlist + logos; Lane 2 **DONE**.
