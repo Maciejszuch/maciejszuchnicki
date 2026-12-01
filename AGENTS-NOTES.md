@@ -1,79 +1,86 @@
-# AGENTS-NOTES — parallel redesign on `cursor/portfolio-site-6582`
+# AGENTS-NOTES — Apple-style redesign on `cursor/portfolio-site-6582`
 
 PR: https://github.com/Maciejszuch/maciejszuchnicki/pull/1  
-Last updated: 2026-12-01 · **Lane 3 Apple LinkedIn + Contact**
+Brief: `/cursor/stores/self/internal/apple-style-redesign.md`  
+Last updated: 2026-12-01 · **Lane 1 Apple foundation** (+ Lane 3 sibling landed)
 
-## Craft bar (Maciej — all lanes)
+## Craft bar (all lanes)
 
-**Sterile, clean, dark-theme, obsessive attention to detail.** Calm precision — not busy spectacle. Anti-AI Design Rulebook wins on conflicts.
+Apple.com product-page + HIG craft on a **sterile dark** surface. Calm precision, generous whitespace, one idea per full-width tile. **No Apple logo / trademarks / proprietary assets.**
 
-- Tight spacing rhythm (`--space-*` scale)
-- Hairline borders (`1px` / `var(--line)`), quiet surfaces, no glow blobs
-- Crisp type, high contrast, no muddy overlays
-- Minimal decoration; sharp geometry (no pill CTAs); amber sparingly
-- Motion: short opacity/transform; respect `prefers-reduced-motion`
-- Dark + amber Apple / Terafab whitespace — no purple, no cream, no broadsheet clutter
+- Helvetica Neue only (hierarchy via weight / size / tracking)
+- Very large tight-tracked headlines; short punchy copy
+- Thin frosted sticky nav; sparse amber; high contrast; no muddy overlays
+- Consistent spacing scale + radii; subtle scroll reveals; `prefers-reduced-motion`
+- Anti-AI sterile craft where it does not block this Apple brief — conflicts flagged below
 
 ## Ownership
 
 | Lane | Owns | Status |
 | --- | --- | --- |
-| **1** | Global tokens, **Helvetica Neue everywhere**, frosted sticky nav, hero clarity, About chrome, craft bar in this file | **DONE** |
-| **2** | Logos in-repo, Work (SelectMEP), Products (logos, badges, waitlist, imagery), strip, Stealth mark | DONE (sibling) — BuildFlo mark corrected |
-| **3** | LinkedIn + Contact tiles (Apple-sparse dark chrome; faithful LIGHT LinkedIn cards) | **DONE** (Apple pass) |
-| **4 / QA** | Screenshots + `full-page-desktop.png` @ 1440 with reveals forced visible | Refresh after hero photo + logo |
-| **Hero photo** | LinkedIn headshot (`maciej-avatar.webp`, 200×200) circular beside name in hero, first viewport desktop+mobile | **DONE** |
+| **1** | Global tokens, thin frosted sticky nav, hero (Maciej photo + Apple-scale type), shared **tile** foundation, this file’s craft bar | **DONE** |
+| **2** | Work + Products tiles + logos (SelectMEP, BuildFlo, Amber, MEP Bank, stealth) | IN PROGRESS (sibling) |
+| **3** | LinkedIn light cards + Contact tiles | **DONE** (sibling Apple pass) |
+| **4 / QA** | Screenshots + `full-page-desktop.png` @ 1440 (reveals forced) + Pages redeploy verify | Pending after L2 |
+
+**Do not rewrite** another lane’s regions without updating this file. Lane 1 owns `:root`, `.site-header` / `.mobile-nav`, `.hero*`, shared `.tile*` / `.btn` / type utilities.
 
 ## Shared tokens (Lane 1 source of truth)
 
 ```css
---font: "Helvetica Neue", Helvetica, Arial, sans-serif;
---font-display: var(--font);
---font-body: var(--font);
---text-display: clamp(3rem, 8.5vw, 5.75rem);
---text-section: clamp(2rem, 4.5vw, 3.25rem);
---bg: #0b0b0c; --bg-deep: #080809; --bg-raised: #121214;
---text: #f3f3f2; --muted: rgba(243,243,242,0.64);
---line: rgba(255,255,255,0.10); --amber: #ffb400;
---space-1…9; --gutter; --max: 1120px; --header-h: 3.5rem; --radius: 0;
+--font / --font-display / --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+--text-display: clamp(3.5rem, 10vw, 7rem);   /* Apple-scale hero */
+--text-section: clamp(2.25rem, 5.2vw, 4rem);
+--tracking-display: -0.045em; --leading-display: 0.94;
+--bg: #0b0b0c; --bg-deep: #080809; --bg-raised: #121214; --bg-media: #161618;
+--text: #f3f3f2; --text-strong: #fafafa; --muted: rgba(243,243,242,0.64);
+--line: rgba(255,255,255,0.10); --amber: #ffb400; /* sparse */
+--space-1…9; --gutter: clamp(1.25rem, 4vw, 3rem); --max: 1120px;
+--header-h: 2.875rem; /* thin nav */
+--radius-control: 980px; /* pill CTAs */
+--radius-tile: 1.75rem;  /* media / tile wells — Lane 2 may use */
+--radius: 0;             /* default chrome stays sharp */
 ```
 
-Nav frost (restrained, nav-only): `rgba(11,11,12,0.78)` + `blur(14px)` + hairline bottom.
+**Nav frost (thin, nav-only):** `rgba(11,11,12,0.62)` + `blur(18px)` + hairline bottom.
 
-LinkedIn-local (Lane 3): panel `#f3f2ef`, card `#fff`, hashtag `#0a66c2`, `--li-font` may mirror Helvetica inside cards.
+**Tile foundation:** `.tile` / `.tile-inner` / `.tile-eyebrow` / `.tile-title` / `.tile-lede` / `.tile--deep`. One idea per full-width band.
 
-## Conflicts (Anti-AI wins where they clash)
+**Links:** `.text-link` / `.text-link-more` → “Learn more ›” pattern.
 
-| Request | Anti-AI rule | Resolution |
+LinkedIn-local (Lane 3): panel `#f3f2ef`, card `#fff`, hashtag `#0a66c2` — do not bleed white chrome elsewhere.
+
+## Conflicts (Apple brief vs Anti-AI)
+
+| Request | Anti-AI / prior | Resolution |
 | --- | --- | --- |
-| Helvetica Neue (+ Arial fallback) site-wide | No Inter/Roboto/**Arial**/Geist as *identity* | **Lane 1 keeps Helvetica Neue** as intentional single family (Maciej clarity + sterile Apple craft; hierarchy via weight/size). Arial is fallback only. Syne/Outfit removed. |
-| Heavy frosted-glass nav | Glassmorphism everywhere smell | **Restrained frost on sticky nav only** — high-opacity fill + light blur. No frosted Work/Products/Contact panels. |
-| Bright product-page hero vs ZHA cinematic | Brand-first cinematic full-bleed | **Keep full-bleed**; lifted veil brightness; cut muddy multi-radial glows; name stays dominant. |
-| LinkedIn white `#fff` cards | Dark coherence | **Lane 3 kept** — Maciej-explicit for that section only; do not bleed white chrome elsewhere. |
-| Apple brief “simple pill buttons” | Craft bar: sharp geometry, no pill CTAs | **Sharp `--radius: 0` buttons** on Contact/LinkedIn chrome; Learn more › text-links instead of pills. |
-| Product logo wells | Cards wrapping everything | **Lane 2** — allowed narrowly for logo legibility. |
+| Simple **pill** CTAs | Sharp geometry / no pills | **Apple brief wins** for shared `.btn` (`--radius-control`). Surfaces stay sharp (`--radius: 0`). |
+| Tile radii on media | Cards-smell | **`--radius-tile` allowed** for media wells only — Lane 2; not decorative card chrome. |
+| Helvetica Neue + Arial fallback | No Arial as identity | **Keep Helvetica Neue**; Arial is fallback only. |
+| Frosted glass | Glassmorphism smell | **Thin frost on sticky nav only** — not on Work/Products/Contact panels. |
+| LinkedIn white cards | Dark coherence | **Lane 3** — Maciej-explicit for that section only. |
+| Full-bleed hero image | Brand-first | **Keep full-bleed**; quieter veil; name + portrait dominate first viewport. |
 
-**Note:** An earlier Lane 2 note claimed Syne/Outfit should remain globally — that conflicted with Lane 1 ownership. **Lane 1 tokens win for global type.**
+## Lane 1 decisions (this pass)
 
-## Lane 1 decisions
+1. Rebased craft bar to Apple product-page whitespace + type scale.
+2. Thinner frosted sticky nav; pill Contact CTA; active spy unchanged.
+3. Hero recentred: portrait + Apple-scale name, short tagline, pill primary + Learn more ›.
+4. Shared `.tile*` foundation; manifesto + about remapped onto tiles (copy unchanged).
+5. Did **not** rewrite Work / Products / LinkedIn / Contact section markup (Lanes 2–3).
 
-1. Removed Google Syne/Outfit; Helvetica Neue stack everywhere.
-2. Sticky frosted nav: About · Work · Products · LinkedIn · Contact; **Contact** CTA (mailto); active section spy; mobile menu.
-3. Hero: clearer imagery, quieter veil, simpler tagline, restrained motion.
-4. Preserved Lane 2/3 regions on merge; LinkedIn CSS conflict resolved toward Lane 3 (`--li-*`).
+## Lane 3 notes (sibling)
+
+LinkedIn head + Contact retiled — large tight headlines, centred sparse chrome, `maciej@coppernova.co.uk` hero mailto, › text-links. Light LinkedIn cards/posts/counts unchanged.
 
 ## Handoffs
 
-- QA complete: media under `/cursor/stores/self/media/` including `full-page-desktop.png`.
-- Lanes 2/3: avoid rewriting global `:root`, header, or hero without updating this file.
+- Lane 2: consume `:root`, `.tile*`, `.btn`, `.text-link-more`; avoid rewriting header/hero/` :root`.
+- Lane 4: shoot after L2 lands; redeploy Pages; verify https://maciejszuch.github.io/maciejszuchnicki/ (no CNAME).
 
 ## Changelog
 
-- Lane 3: LinkedIn light feed
-- Lane 2: logos + Work/Products + sterile follow-up
-- **Lane 1:** tokens + Helvetica Neue + frosted nav + hero clarity + craft bar; rebased onto sibling work
-- **Lane 4:** QA pass + screenshots + Anti-AI conflict report
-- **2026-12-01 — BuildFlo logo:** Removed wrong circular multicolour mark + light well (`buildflo.png` / `buildflo.co.uk/buildflo-logo.png`). Replaced with BF monogram from live `buildflo.co.uk/icon.png` as `buildflo-mark.svg` (+ PNG), lockup matching Amber/MEP Bank (no light box).
-- **2026-12-01 — Hero portrait:** `maciej-avatar.webp` (200×200 LinkedIn headshot) circular beside the hero name; display size ≤200px so it stays sharp; visible on first load desktop + mobile.
-- **2026-12-01 — Pages CI:** `GITHUB_TOKEN` cannot create Pages; `environment: github-pages` fails the job *before steps* when unset. Workflow probes `/pages` first; deploy job runs only when ready. Admin: Settings → Pages → Source: **GitHub Actions**.
-- **2026-12-01 — Lane 3 Apple:** LinkedIn head + Contact retiled — large tight headlines, centred sparse chrome, `maciej@coppernova.co.uk` hero mailto, › text-links. Light LinkedIn cards/posts/counts unchanged. No nav/hero/products edits.
+- Prior: sterile Lane 1 tokens, LinkedIn feed, logos, hero portrait, Pages probe CI.
+- **2026-12-01 — BuildFlo logo:** BF monogram lockup (no wrong circular mark / light well).
+- **2026-12-01 — Lane 3 Apple:** LinkedIn + Contact tiles (sibling).
+- **2026-12-01 — Lane 1 Apple:** tokens + thin frost nav + Apple-scale hero + tile foundation; Lane 1 **DONE**.
