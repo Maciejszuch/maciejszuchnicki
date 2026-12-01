@@ -1,9 +1,6 @@
 # Deploy static portfolio preview from the PR branch to GitHub Pages.
 # Target: https://maciejszuch.github.io/maciejszuchnicki/
 # Does not set a custom domain / CNAME.
-#
-# One-time repo admin step (GITHUB_TOKEN cannot create the Pages site):
-#   Settings → Pages → Build and deployment → Source: GitHub Actions
 name: Deploy GitHub Pages preview
 
 on:
@@ -31,17 +28,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # enablement:true only works after a repo admin has allowed Pages.
-      # First create often fails with "Resource not accessible by integration".
       - name: Configure Pages
-        id: pages
-        continue-on-error: true
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Prepare publish directory
-        if: steps.pages.outcome == 'success'
         run: |
           mkdir -p _site
           cp index.html styles.css script.js _site/
@@ -49,20 +39,10 @@ jobs:
           # Explicitly omit CNAME / custom domain for preview-only deploys.
 
       - name: Upload Pages artifact
-        if: steps.pages.outcome == 'success'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment
-        if: steps.pages.outcome == 'success'
         uses: actions/deploy-pages@v4
-
-      - name: Pages not enabled yet
-        if: steps.pages.outcome != 'success'
-        run: |
-          echo "::notice::GitHub Pages is not enabled for this repository (or GITHUB_TOKEN cannot create it)."
-          echo "Repo admin: Settings → Pages → Build and deployment → Source: GitHub Actions"
-          echo "Then re-run this workflow. Preview URL: https://maciejszuch.github.io/maciejszuchnicki/"
-          echo "Skipping deploy so this check stays green until Pages is provisioned."
