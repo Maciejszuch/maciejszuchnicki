@@ -44,3 +44,4 @@ Set the canonical domain to `maciejszuchnicki.com` and ensure HTTPS. Open Graph 
 
 - Product photography is compressed under `assets/images/` (JPEG + WebP). Source files remain in `images/`.
 - Prefer `prefers-reduced-motion`: cinematic Ken Burns, reveal animations, and parallax are disabled when requested.
+- Design craft for agents: see `AGENTS.md` (Anti-AI Design Master Rule).

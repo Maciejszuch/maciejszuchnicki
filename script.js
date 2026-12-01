@@ -55,7 +55,7 @@
           }
         });
       },
-      { threshold: 0.14, rootMargin: "0px 0px -6% 0px" }
+      { threshold: 0.12, rootMargin: "0px 0px -5% 0px" }
     );
     reveals.forEach((el) => revealObserver.observe(el));
   } else {
@@ -68,7 +68,6 @@
     });
   }, 2800);
 
-  // Subtle parallax on work visual (disabled for reduced motion)
   const parallaxEl = document.querySelector("[data-parallax] img");
   if (parallaxEl && !reduceMotion) {
     let ticking = false;
@@ -77,8 +76,8 @@
       const viewH = window.innerHeight || 1;
       const progress = (viewH - rect.top) / (viewH + rect.height);
       const clamped = Math.max(0, Math.min(1, progress));
-      const shift = (clamped - 0.5) * 18;
-      parallaxEl.style.transform = `scale(1.08) translate3d(0, ${shift}px, 0)`;
+      const shift = (clamped - 0.5) * 14;
+      parallaxEl.style.transform = `translate3d(0, ${shift}px, 0) scale(1.06)`;
       ticking = false;
     };
     window.addEventListener(
@@ -93,9 +92,4 @@
     );
     update();
   }
-
-  // Glitch text duplication for stealth block
-  document.querySelectorAll(".glitch-text").forEach((el) => {
-    el.setAttribute("data-text", el.textContent || "");
-  });
 })();
