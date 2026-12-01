@@ -20,7 +20,7 @@ Last updated: 2026-12-01 · **Lane 1 DONE**
 | **1** | Global tokens, **Helvetica Neue everywhere**, frosted sticky nav, hero clarity, About/Contact chrome, craft bar in this file | **DONE** |
 | **2** | Logos in-repo, Work (SelectMEP), Products (logos, badges, waitlist, imagery), strip, Stealth mark | DONE (sibling) |
 | **3** | LinkedIn feed cards (faithful light UI, 3-across) | DONE (sibling) |
-| **4 / QA** | Final screenshots + `full-page-desktop.png` @ 1440 with reveals forced visible | In progress |
+| **4 / QA** | Final screenshots + `full-page-desktop.png` @ 1440 with reveals forced visible | **DONE** — report `/cursor/stores/self/internal/portfolio-redesign-qa-report.md` |
 
 ## Shared tokens (Lane 1 source of truth)
 
@@ -61,7 +61,7 @@ LinkedIn-local (Lane 3): panel `#f3f2ef`, card `#fff`, hashtag `#0a66c2`, `--li-
 
 ## Handoffs
 
-- **QA (Lane 4):** Capture nav/hero, about, work, products, LinkedIn, contact (desktop+mobile) + `full-page-desktop.png` — force `.reveal` / `.reveal-hero` visible first.
+- QA complete: media under `/cursor/stores/self/media/` including `full-page-desktop.png`.
 - Lanes 2/3: avoid rewriting global `:root`, header, or hero without updating this file.
 
 ## Changelog
@@ -69,3 +69,4 @@ LinkedIn-local (Lane 3): panel `#f3f2ef`, card `#fff`, hashtag `#0a66c2`, `--li-
 - Lane 3: LinkedIn light feed
 - Lane 2: logos + Work/Products + sterile follow-up
 - **Lane 1:** tokens + Helvetica Neue + frosted nav + hero clarity + craft bar; rebased onto sibling work
+- **Lane 4:** QA pass + screenshots + Anti-AI conflict report
