@@ -9,7 +9,7 @@ Branch: `cursor/portfolio-site-6582`
 | --- | --- | --- |
 | 1 | Global nav / hero / clarity shell | (other lane) |
 | 2 | Work / products / logos | (other lane) |
-| 3 | LinkedIn feed cards (faithful light UI) | **ACTIVE — this agent** |
+| 3 | LinkedIn feed cards (faithful light UI) | **DONE — pushed `281ea7f`** |
 | QA | Final screenshot set + full-page | (other lane) |
 
 ## Lane 3 decisions (LinkedIn)
