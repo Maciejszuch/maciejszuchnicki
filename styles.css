@@ -1045,3 +1045,222 @@ button {
     transform: none;
   }
 }
+
+/* ——— About ——— */
+.about {
+  padding: clamp(4.5rem, 12vh, 7.5rem) var(--gutter);
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+
+.about-inner {
+  width: min(100%, var(--max));
+  margin: 0 auto;
+  display: grid;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.about-photo {
+  width: 200px;
+  height: 200px;
+}
+
+.about-photo img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-media);
+}
+
+.about-title {
+  margin: 0 0 1rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 4vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  max-width: 18ch;
+}
+
+.about-body {
+  margin: 0 0 0.95rem;
+  color: var(--muted);
+  font-size: 1.06rem;
+  max-width: var(--measure);
+}
+
+.about-body strong {
+  color: var(--text-strong);
+  font-weight: 600;
+}
+
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem 1.35rem;
+  margin-top: 1.25rem;
+}
+
+@media (min-width: 720px) {
+  .about-inner {
+    grid-template-columns: 200px 1fr;
+    gap: 2.75rem;
+    align-items: center;
+  }
+}
+
+/* ——— LinkedIn feed ——— */
+.linkedin {
+  padding: clamp(4.5rem, 12vh, 7.5rem) var(--gutter);
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+
+.linkedin-head {
+  width: min(100%, var(--max));
+  margin: 0 auto 2.25rem;
+  display: grid;
+  gap: 0.85rem;
+  justify-items: start;
+}
+
+.linkedin-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  max-width: 16ch;
+}
+
+.linkedin-lede {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  max-width: 40rem;
+}
+
+.li-feed {
+  width: min(100%, 640px);
+  margin: 0 auto;
+  display: grid;
+  gap: 1rem;
+}
+
+.li-card {
+  position: relative;
+  padding: 1.15rem 1.2rem 0.95rem;
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+}
+
+.li-card-link {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.li-card-head,
+.li-body,
+.li-engage {
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.li-more {
+  pointer-events: auto;
+}
+
+.li-card-head {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.li-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+
+.li-meta {
+  min-width: 0;
+}
+
+.li-name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.98rem;
+  letter-spacing: -0.01em;
+}
+
+.li-headline,
+.li-time {
+  margin: 0.1rem 0 0;
+  color: var(--muted-soft);
+  font-size: 0.78rem;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.li-text {
+  margin: 0;
+  color: var(--text);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.li-text.is-clamped {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
+
+.li-tags {
+  display: inline;
+  color: var(--amber);
+}
+
+.li-more {
+  margin-top: 0.35rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.li-more:hover {
+  color: var(--amber);
+}
+
+.li-engage {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted-soft);
+  font-size: 0.8rem;
+}
+
+.li-engage:empty,
+.li-engage span:empty {
+  display: none;
+}

@@ -92,4 +92,36 @@
     );
     update();
   }
+
+  // LinkedIn-style "see more" — truncate only in UI, never rewrite copy
+  document.querySelectorAll("[data-expandable]").forEach((wrap) => {
+    const text = wrap.querySelector("[data-preview]");
+    const btn = wrap.querySelector("[data-more]");
+    if (!text || !btn) return;
+
+    const measure = () => {
+      text.classList.add("is-clamped");
+      const overflow = text.scrollHeight > text.clientHeight + 1;
+      btn.hidden = !overflow;
+      if (!overflow) text.classList.remove("is-clamped");
+    };
+
+    measure();
+    window.addEventListener("resize", measure);
+
+    btn.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      const expanded = btn.getAttribute("aria-expanded") === "true";
+      if (expanded) {
+        text.classList.add("is-clamped");
+        btn.textContent = "see more";
+        btn.setAttribute("aria-expanded", "false");
+      } else {
+        text.classList.remove("is-clamped");
+        btn.textContent = "see less";
+        btn.setAttribute("aria-expanded", "true");
+      }
+    });
+  });
 })();

@@ -42,6 +42,24 @@ Set the canonical domain to `maciejszuchnicki.com` and ensure HTTPS. Open Graph 
 
 ## Content notes
 
-- Product photography is compressed under `assets/images/` (JPEG + WebP). Source files remain in `images/`.
+- Product photography / live UI shots live under `assets/images/` (WebP). Source photos remain in `images/`.
 - Prefer `prefers-reduced-motion`: cinematic Ken Burns, reveal animations, and parallax are disabled when requested.
 - Design craft for agents: see `AGENTS.md` (Anti-AI Design Master Rule).
+
+## Image credits (Pexels)
+
+All Pexels photos are free under the [Pexels Licence](https://www.pexels.com/license/). Downloaded as optimised WebP into `assets/images/` (not hotlinked).
+
+| File | Photo | Photographer |
+| --- | --- | --- |
+| `pexels-hvac-hall.webp` | [Industrial interior with exposed HVAC ductwork](https://www.pexels.com/photo/industrial-interior-with-exposed-hvac-ductwork-30749458/) | Jakub Zerdzicki |
+| `pexels-plant.webp` | [Industrial air compressor system in plant](https://www.pexels.com/photo/industrial-air-compressor-system-in-plant-31257317/) | Mazhar Ulazhar |
+| `pexels-pipes.webp` | [Industrial pipes and ducts](https://www.pexels.com/photo/industrial-pipes-and-ducts-in-sepia-tone-28806925/) | Declan Wright |
+| `pexels-duct-ceiling.webp` | [Alloy tube under ceiling](https://www.pexels.com/photo/17469815/) | Arti Kh |
+| `pexels-blueprint.webp` | [Architectural floor plan](https://www.pexels.com/photo/a-photo-of-a-floor-plan-4458205/) | Ivan S |
+| `pexels-london-aerial.webp` | [Aerial view of city buildings (Canary Wharf)](https://www.pexels.com/photo/aerial-view-of-city-buildings-11491154/) | Ollie Craig |
+| `pexels-city-night.webp` | [Illuminated cityscape at night](https://www.pexels.com/photo/illuminated-cityscape-against-blue-sky-at-night-316093/) | Pixabay |
+| `pexels-site-review.webp` | [Engineers reviewing plans on site](https://www.pexels.com/photo/two-man-holding-white-paper-1216589/) | Anamul Rezwan |
+
+Also in-repo: live screenshots `shot-buildflo.webp`, `shot-amber.webp`, `shot-mepbank.webp` captured from the product sites; LinkedIn profile photo as `maciej-avatar.webp` (200×200 source — a higher-res headshot would help).
+Hero background remains the project’s own `hero-bg` derived from `/images/buildflo-facade.jpg`.
