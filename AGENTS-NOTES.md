@@ -1,7 +1,7 @@
 # AGENTS-NOTES — parallel redesign on `cursor/portfolio-site-6582`
 
 PR: https://github.com/Maciejszuch/maciejszuchnicki/pull/1  
-Last updated: 2026-12-01 · **Hero photo + BuildFlo logo fix**
+Last updated: 2026-12-01 · **Lane 3 Apple LinkedIn + Contact**
 
 ## Craft bar (Maciej — all lanes)
 
@@ -18,9 +18,9 @@ Last updated: 2026-12-01 · **Hero photo + BuildFlo logo fix**
 
 | Lane | Owns | Status |
 | --- | --- | --- |
-| **1** | Global tokens, **Helvetica Neue everywhere**, frosted sticky nav, hero clarity, About/Contact chrome, craft bar in this file | **DONE** |
+| **1** | Global tokens, **Helvetica Neue everywhere**, frosted sticky nav, hero clarity, About chrome, craft bar in this file | **DONE** |
 | **2** | Logos in-repo, Work (SelectMEP), Products (logos, badges, waitlist, imagery), strip, Stealth mark | DONE (sibling) — BuildFlo mark corrected |
-| **3** | LinkedIn feed cards (faithful light UI, 3-across) | DONE (sibling) |
+| **3** | LinkedIn + Contact tiles (Apple-sparse dark chrome; faithful LIGHT LinkedIn cards) | **DONE** (Apple pass) |
 | **4 / QA** | Screenshots + `full-page-desktop.png` @ 1440 with reveals forced visible | Refresh after hero photo + logo |
 | **Hero photo** | LinkedIn headshot (`maciej-avatar.webp`, 200×200) circular beside name in hero, first viewport desktop+mobile | **DONE** |
 
@@ -50,6 +50,7 @@ LinkedIn-local (Lane 3): panel `#f3f2ef`, card `#fff`, hashtag `#0a66c2`, `--li-
 | Heavy frosted-glass nav | Glassmorphism everywhere smell | **Restrained frost on sticky nav only** — high-opacity fill + light blur. No frosted Work/Products/Contact panels. |
 | Bright product-page hero vs ZHA cinematic | Brand-first cinematic full-bleed | **Keep full-bleed**; lifted veil brightness; cut muddy multi-radial glows; name stays dominant. |
 | LinkedIn white `#fff` cards | Dark coherence | **Lane 3 kept** — Maciej-explicit for that section only; do not bleed white chrome elsewhere. |
+| Apple brief “simple pill buttons” | Craft bar: sharp geometry, no pill CTAs | **Sharp `--radius: 0` buttons** on Contact/LinkedIn chrome; Learn more › text-links instead of pills. |
 | Product logo wells | Cards wrapping everything | **Lane 2** — allowed narrowly for logo legibility. |
 
 **Note:** An earlier Lane 2 note claimed Syne/Outfit should remain globally — that conflicted with Lane 1 ownership. **Lane 1 tokens win for global type.**
@@ -75,3 +76,4 @@ LinkedIn-local (Lane 3): panel `#f3f2ef`, card `#fff`, hashtag `#0a66c2`, `--li-
 - **2026-12-01 — BuildFlo logo:** Removed wrong circular multicolour mark + light well (`buildflo.png` / `buildflo.co.uk/buildflo-logo.png`). Replaced with BF monogram from live `buildflo.co.uk/icon.png` as `buildflo-mark.svg` (+ PNG), lockup matching Amber/MEP Bank (no light box).
 - **2026-12-01 — Hero portrait:** `maciej-avatar.webp` (200×200 LinkedIn headshot) circular beside the hero name; display size ≤200px so it stays sharp; visible on first load desktop + mobile.
 - **2026-12-01 — Pages CI:** `GITHUB_TOKEN` cannot create Pages; `environment: github-pages` fails the job *before steps* when unset. Workflow probes `/pages` first; deploy job runs only when ready. Admin: Settings → Pages → Source: **GitHub Actions**.
+- **2026-12-01 — Lane 3 Apple:** LinkedIn head + Contact retiled — large tight headlines, centred sparse chrome, `maciej@coppernova.co.uk` hero mailto, › text-links. Light LinkedIn cards/posts/counts unchanged. No nav/hero/products edits.
