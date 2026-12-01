@@ -115,11 +115,11 @@
       const expanded = btn.getAttribute("aria-expanded") === "true";
       if (expanded) {
         text.classList.add("is-clamped");
-        btn.textContent = "see more";
+        btn.textContent = "…more";
         btn.setAttribute("aria-expanded", "false");
       } else {
         text.classList.remove("is-clamped");
-        btn.textContent = "see less";
+        btn.textContent = "…less";
         btn.setAttribute("aria-expanded", "true");
       }
     });
