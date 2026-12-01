@@ -211,6 +211,21 @@
         <div class="work-grid">
           <div class="work-copy reveal">
             <p class="section-kicker">Work</p>
+            <a
+              class="employer-logo"
+              href="https://selectmep.co.uk"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="SelectMEP"
+            >
+              <img
+                src="assets/images/logos/selectmep.png"
+                alt="SelectMEP"
+                width="220"
+                height="50"
+                loading="lazy"
+              />
+            </a>
             <h2 class="work-title">Mechanical Design Engineer at SelectMEP</h2>
             <p class="work-body">
               Currently designing building services as a mechanical design engineer at
@@ -259,13 +274,54 @@
         <div class="products-head-inner reveal">
           <p class="section-kicker">Products</p>
           <h2 class="products-head-title">
-            Four bets on a faster
-            <span class="text-amber">MEP industry.</span>
+            Products I’ve built
           </h2>
           <p class="products-head-lede">
-            Each product attacks a different friction point — from issue day to graduate ramp-up —
+            Four bets on a faster MEP industry — each attacks a different friction point,
             built by someone who still does the job.
           </p>
+
+          <nav class="product-jump" aria-label="Product jump links">
+            <a href="#buildflo">BuildFlo</a>
+            <a href="#amber">Amber</a>
+            <a href="#mepbank">MEP Bank</a>
+            <a href="#stealth">Stealth</a>
+          </nav>
+
+          <ul class="logo-strip" aria-label="Products I've built">
+            <li>
+              <a class="logo-strip-item logo-well" href="#buildflo" aria-label="BuildFlo">
+                <img src="assets/images/logos/buildflo.png" alt="BuildFlo" width="160" height="38" loading="lazy" />
+              </a>
+            </li>
+            <li>
+              <a class="logo-strip-item logo-well" href="#amber" aria-label="Amber">
+                <span class="brand-lockup">
+                  <img src="assets/images/logos/amber-favicon.svg" alt="" width="28" height="28" />
+                  <span>Amber</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="logo-strip-item logo-well" href="#mepbank" aria-label="MEP Bank">
+                <span class="brand-lockup">
+                  <img src="assets/images/logos/mepbank-mark.svg" alt="" width="28" height="28" />
+                  <span>MEP Bank</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="logo-strip-item logo-strip-stealth" href="#stealth" aria-label="Stealth project">
+                <span class="stealth-lock-mark" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <rect x="4" y="10" width="16" height="11" rx="1" />
+                    <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+                  </svg>
+                </span>
+                <span>Stealth</span>
+              </a>
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -281,6 +337,9 @@
         </div>
         <div class="product-editorial-body">
           <div class="product-copy reveal">
+            <div class="product-brand logo-well">
+              <img src="assets/images/logos/buildflo.png" alt="BuildFlo" width="180" height="42" loading="lazy" />
+            </div>
             <p class="status-badge status-testing">In testing</p>
             <h3 class="product-title">BuildFlo</h3>
             <p class="product-desc">
@@ -305,9 +364,21 @@
               >
             </div>
           </div>
-          <div class="product-aside reveal" aria-hidden="true">
-            <img src="assets/images/pexels-plant.webp" alt="" width="1600" height="958" loading="lazy" />
-            <img src="assets/images/pexels-pipes.webp" alt="" width="1400" height="1859" loading="lazy" />
+          <div class="product-aside reveal">
+            <img
+              src="assets/images/pexels-plant.webp"
+              alt="Industrial plant equipment and piping"
+              width="1600"
+              height="958"
+              loading="lazy"
+            />
+            <img
+              src="assets/images/pexels-pipes.webp"
+              alt="Industrial pipes and ducts"
+              width="1400"
+              height="1859"
+              loading="lazy"
+            />
           </div>
         </div>
       </article>
@@ -323,6 +394,12 @@
           />
         </div>
         <div class="product-copy reveal">
+          <div class="product-brand">
+            <span class="brand-lockup brand-lockup-lg">
+              <img src="assets/images/logos/amber-favicon.svg" alt="" width="36" height="36" />
+              <span class="sr-only">Amber</span>
+            </span>
+          </div>
           <p class="status-badge status-beta">Testing / beta roll-out</p>
           <h3 class="product-title">Amber</h3>
           <p class="product-desc">
@@ -351,6 +428,12 @@
 
       <article class="product product-led" id="mepbank">
         <div class="product-led-copy reveal">
+          <div class="product-brand">
+            <span class="brand-lockup brand-lockup-lg">
+              <img src="assets/images/logos/mepbank-mark.svg" alt="" width="40" height="40" />
+              <span class="sr-only">MEP Bank</span>
+            </span>
+          </div>
           <p class="status-badge status-building">Building</p>
           <h3 class="product-title">MEP Bank</h3>
           <p class="product-desc">
@@ -403,6 +486,12 @@
       <article class="stealth" id="stealth" aria-labelledby="stealth-title">
         <div class="stealth-inner reveal">
           <p class="status-badge status-stealth">Building in stealth</p>
+          <div class="stealth-lock-mark stealth-lock-mark-lg" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="4" y="10" width="16" height="11" rx="1" />
+              <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+            </svg>
+          </div>
           <h3 class="stealth-title" id="stealth-title">
             <span class="redacted" aria-hidden="true">████████████</span>
             <span class="sr-only">Classified project</span>

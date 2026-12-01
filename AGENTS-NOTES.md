@@ -1,52 +1,56 @@
-# AGENTS-NOTES — parallel redesign coordination
+# AGENTS-NOTES — parallel redesign on `cursor/portfolio-site-6582`
 
 PR: https://github.com/Maciejszuch/maciejszuchnicki/pull/1  
-Branch: `cursor/portfolio-site-6582`
+**Anti-AI rules win** over clarity-brief conflicts for global chrome. Flag conflicts here.
 
 ## Ownership
 
-| Lane | Owner focus | Status |
+| Lane | Owns | Status |
 | --- | --- | --- |
-| 1 | Global nav / hero / clarity shell | (other lane) |
-| 2 | Work / products / logos | (other lane) |
-| 3 | LinkedIn feed cards (faithful light UI) | **DONE — pushed `281ea7f`** |
+| 1 | Global type/colour/spacing, sticky nav, hero, About, Contact | (other lane) |
+| **2** | Logos in-repo, Work (SelectMEP), Products (logos, badges, waitlist, imagery), “Products I've built” strip, Stealth mark | **DONE — this push** |
+| 3 | LinkedIn feed cards (faithful light UI) | **DONE — `281ea7f` / notes below** |
 | QA | Final screenshot set + full-page | (other lane) |
 
-## Lane 3 decisions (LinkedIn)
+## Shared tokens (current)
 
-- Scope: `#linkedin` section markup + scoped CSS under `.linkedin` / `.li-*` + see-more JS. Do not rewrite global nav, hero, products, work.
-- Faithful light LinkedIn cards: `#fff` cards on LinkedIn-grey panel (`#f3f2ef`) inside dark site.
-- Card type: Helvetica Neue stack **scoped to LinkedIn cards only** (site identity fonts left to other lanes / Anti-AI).
-- 48px round avatar; bold name (no invented degree/credentials); grey headline; `1d • 🌐`; `…more` truncation; hashtags `#0a66c2`.
-- Reaction row with SVG icons (not emoji) + real counts only; Like / Comment / Repost / Send bar.
-- Desktop: 3-column grid; mobile: stacked.
-- Follow CTA + Nottingham / ~3K / posting-till-Christmas facts kept.
+- `--font-display: "Syne"` / `--font-body: "Outfit"` (Lane 2 **does not** globally switch to Helvetica/Arial)
+- Warm dark neutrals + `--amber: #ffb400`
+- `--gutter`, `--max: 1120px`, `--header-h: 4rem`
+- LinkedIn-local (Lane 3): panel `#f3f2ef`, card `#fff`, hashtag `#0a66c2`
 
-## Anti-AI conflict flags (Lane 3)
+## Lane 2 decisions
+
+- Logos in `assets/images/logos/` (no hotlinks): `selectmep.png`, `buildflo.png`, `amber-favicon.svg`, `mepbank-mark.svg`
+- CIBSE / CIBSE YEN East Midlands: **omitted** — no clean public logo (404s / favicon-only)
+- Work shows SelectMEP logo; Products head = “Products I’ve built” + jump links + logo strip
+- Varied product compositions kept (editorial / rail / led) — not a repeated 3-card grid
+- Status badges remain sentence-case text labels; Stealth = lock + redacted mark only
+- Light `.logo-well` plates only where dark logos need contrast (functional, not card farm)
+
+## Lane 3 decisions (LinkedIn) — preserved
+
+- Scope: `#linkedin` + `.linkedin` / `.li-*` + see-more JS
+- Faithful light LinkedIn cards on grey panel; Helvetica **scoped to cards only**
+- Real reaction counts only; cards link to profile (no invented per-post URLs)
+
+## Anti-AI conflict flags
 
 | Request | Anti-AI rule | Resolution |
 | --- | --- | --- |
-| Faithful light `#fff` LinkedIn cards | Dark-only coherence / avoid second look | **Keep light cards** — Maciej explicitly requested for this section |
-| LinkedIn blue hashtags `#0a66c2` | Amber-only accent system | **Keep LinkedIn blue inside cards** for fidelity; amber still used for section Follow CTA |
-| Helvetica Neue in cards | No Arial/system as site identity; Syne/Outfit in AGENTS.md | **Scoped to `.li-card` only**; not changing global type |
-| Global Helvetica / frosted nav (clarity brief) | Anti-AI wins for global chrome | **Out of Lane 3 scope** — leave to other lanes; Anti-AI wins globally |
-| Card grid of posts | “Cards wrapping everything” smell | **Allowed** — cards are the interaction/content model of a feed showcase |
-| “bold name + degree” | No invented qualifications | **Name only** — no degree invented |
-
-## Shared tokens (proposed — LinkedIn local)
-
-- Panel: `#f3f2ef`
-- Card: `#ffffff`, border `#e0e0e0`
-- Text: `#191919` / muted `#666666`
-- Link/hashtag: `#0a66c2`
-- Section Follow CTA: site amber primary (outside cards)
+| Helvetica Neue / Arial **everywhere** | No Arial/Inter/Geist as site identity | **Anti-AI wins globally** — Lane 2 keeps Syne/Outfit; Lane 3 scopes Helvetica to LinkedIn cards only |
+| Frosted glass sticky nav | Glassmorphism smell | Lane 1; Lane 2 did not add glass to Work/Products |
+| LinkedIn light `#fff` cards | Dark coherence / avoid second look | **Lane 3 kept** — Maciej explicitly requested for that section |
+| LinkedIn blue hashtags | Amber-only accent | **Scoped inside cards**; amber CTA outside |
+| Product logo wells on light plates | Cards wrapping everything | **Allowed narrowly** for logo legibility on dark BG |
 
 ## Handoffs
 
-- Other lanes: avoid editing `#linkedin` HTML block and `.linkedin`/`.li-*` CSS unless coordinating here.
-- QA: LinkedIn screenshots after this lands.
+- QA: capture Work (SelectMEP logo) + Products (logos/strip) after this lands
+- Other lanes: avoid rewriting `#work` / `#products`…`#stealth` unless coordinating
+- Open: higher-res avatar; per-post LinkedIn permalinks
 
-## Open questions
+## Changelog
 
-- Exact per-post LinkedIn permalinks still unavailable — cards link to profile.
-- Higher-res avatar still preferred (200×200 source).
+- Lane 3: LinkedIn light feed + conflict notes
+- Lane 2: logos + Work/Products clarity redesign; merged notes with Lane 3

@@ -63,3 +63,14 @@ All Pexels photos are free under the [Pexels Licence](https://www.pexels.com/lic
 
 Also in-repo: live screenshots `shot-buildflo.webp`, `shot-amber.webp`, `shot-mepbank.webp` captured from the product sites; LinkedIn profile photo as `maciej-avatar.webp` (200×200 source — a higher-res headshot would help).
 Hero background remains the project’s own `hero-bg` derived from `/images/buildflo-facade.jpg`.
+
+### Product / employer logos (`assets/images/logos/`)
+
+Downloaded from live sites (not hotlinked):
+
+- `selectmep.png` — SelectMEP colour wordmark (`selectmep.co.uk`)
+- `buildflo.png` — BuildFlo wordmark (`buildflo.co.uk/buildflo-logo.png`)
+- `amber-favicon.svg` — Amber mark (`amber-cad.com/assets/img/favicon.svg`)
+- `mepbank-mark.svg` — MEP Bank mark (`mepbank.com/images/mep-bank-mark.svg`)
+
+CIBSE / CIBSE YEN East Midlands: no clean public logo asset found (favicon-only / 404s) — omitted.
