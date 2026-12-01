@@ -54,3 +54,4 @@ PR: https://github.com/Maciejszuch/maciejszuchnicki/pull/1
 
 - Lane 3: LinkedIn light feed + conflict notes
 - Lane 2: logos + Work/Products clarity redesign; merged notes with Lane 3
+- Lane 2 follow-up: sterile Work/Products pass — removed jump-nav clutter, quieter logo strip/hairlines, restrained uppercase micro-badges, softer stealth, crisper quieter imagery filters
