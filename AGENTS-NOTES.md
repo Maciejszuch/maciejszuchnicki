@@ -74,4 +74,4 @@ LinkedIn-local (Lane 3): panel `#f3f2ef`, card `#fff`, hashtag `#0a66c2`, `--li-
 - **Lane 4:** QA pass + screenshots + Anti-AI conflict report
 - **2026-12-01 — BuildFlo logo:** Removed wrong circular multicolour mark + light well (`buildflo.png` / `buildflo.co.uk/buildflo-logo.png`). Replaced with BF monogram from live `buildflo.co.uk/icon.png` as `buildflo-mark.svg` (+ PNG), lockup matching Amber/MEP Bank (no light box).
 - **2026-12-01 — Hero portrait:** `maciej-avatar.webp` (200×200 LinkedIn headshot) circular beside the hero name; display size ≤200px so it stays sharp; visible on first load desktop + mobile.
-- **2026-12-01 — Pages CI:** `configure-pages` cannot create the site (`Resource not accessible by integration`). Workflow now skips deploy (stays green) until a repo admin sets Pages source to **GitHub Actions**.
+- **2026-12-01 — Pages CI:** `GITHUB_TOKEN` cannot create Pages; `environment: github-pages` fails the job *before steps* when unset. Workflow probes `/pages` first; deploy job runs only when ready. Admin: Settings → Pages → Source: **GitHub Actions**.
