@@ -69,7 +69,7 @@ Hero background remains the project’s own `hero-bg` derived from `/images/buil
 Downloaded from live sites (not hotlinked):
 
 - `selectmep.png` — SelectMEP colour wordmark (`selectmep.co.uk`)
-- `buildflo.png` — BuildFlo wordmark (`buildflo.co.uk/buildflo-logo.png`)
+- `buildflo-mark.svg` / `buildflo-mark.png` — BuildFlo BF monogram (`buildflo.co.uk/icon.png`; old circular multicolour `buildflo-logo.png` removed)
 - `amber-favicon.svg` — Amber mark (`amber-cad.com/assets/img/favicon.svg`)
 - `mepbank-mark.svg` — MEP Bank mark (`mepbank.com/images/mep-bank-mark.svg`)
 

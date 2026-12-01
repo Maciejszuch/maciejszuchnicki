@@ -410,7 +410,7 @@ button {
     var(--space-9);
   display: grid;
   gap: var(--space-5);
-  max-width: 40rem;
+  max-width: 46rem;
   justify-self: center;
 }
 
@@ -423,9 +423,30 @@ button {
   color: var(--amber);
 }
 
+.hero-identity {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.85rem, 2.2vw, 1.35rem);
+  max-width: 100%;
+}
+
+.hero-portrait {
+  flex: 0 0 auto;
+  width: clamp(4.25rem, 9vw, 5.75rem);
+  height: clamp(4.25rem, 9vw, 5.75rem);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-media);
+  /* Keep the 200px LinkedIn headshot sharp — never upscale */
+  image-rendering: auto;
+}
+
 .hero-title {
   margin: 0;
-  max-width: 11ch;
+  max-width: 12ch;
+  min-width: 0;
 }
 
 .hero-name {
@@ -1428,17 +1449,6 @@ button {
   margin: 0 0 1rem;
 }
 
-.product-brand.logo-well,
-.product-brand.logo-strip-item--light {
-  width: fit-content;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.45rem 0.7rem;
-  background: rgba(236, 234, 227, 0.92);
-  border: 1px solid rgba(242, 239, 230, 0.06);
-}
-
 .product-brand img {
   display: block;
   width: auto;
@@ -1462,6 +1472,13 @@ button {
   width: 22px;
   height: 22px;
   object-fit: contain;
+  color: var(--text);
+}
+
+/* BuildFlo BF mark is wider than square product marks */
+.brand-lockup img[src*="buildflo-mark"] {
+  width: 36px;
+  height: 14px;
 }
 
 .brand-lockup-lg {
@@ -1472,6 +1489,12 @@ button {
 .brand-lockup-lg img {
   width: 32px;
   height: 32px;
+}
+
+.brand-lockup-lg img[src*="buildflo-mark"] {
+  width: 44px;
+  height: 16px;
+  color: var(--text);
 }
 
 .logo-strip {
@@ -1513,19 +1536,6 @@ button {
   height: 28px;
   max-width: 130px;
   object-fit: contain;
-}
-
-.logo-strip-item--light {
-  background: rgba(236, 234, 227, 0.06);
-}
-
-.logo-strip-item--light:hover {
-  background: rgba(236, 234, 227, 0.1);
-}
-
-.logo-strip-item--light img {
-  /* Keep BuildFlo wordmark crisp on quiet dark */
-  filter: brightness(1.35) contrast(1.05);
 }
 
 .logo-strip-stealth {
@@ -1617,8 +1627,7 @@ button {
   .product-rail-media img,
   .product-led-strip img,
   .product-aside img,
-  .work-visual img,
-  .logo-strip-item--light img {
+  .work-visual img {
     filter: none;
   }
 }

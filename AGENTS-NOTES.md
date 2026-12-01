@@ -1,26 +1,28 @@
 # AGENTS-NOTES — parallel redesign on `cursor/portfolio-site-6582`
 
 PR: https://github.com/Maciejszuch/maciejszuchnicki/pull/1  
-Last updated: 2026-12-01 · **Lane 1 DONE**
+Last updated: 2026-12-01 · **Hero photo + BuildFlo logo fix**
 
 ## Craft bar (Maciej — all lanes)
 
-**Sterile, clean, dark-theme, obsessive attention to detail.** Calm precision — not busy spectacle.
+**Sterile, clean, dark-theme, obsessive attention to detail.** Calm precision — not busy spectacle. Anti-AI Design Rulebook wins on conflicts.
 
 - Tight spacing rhythm (`--space-*` scale)
 - Hairline borders (`1px` / `var(--line)`), quiet surfaces, no glow blobs
 - Crisp type, high contrast, no muddy overlays
 - Minimal decoration; sharp geometry (no pill CTAs); amber sparingly
 - Motion: short opacity/transform; respect `prefers-reduced-motion`
+- Dark + amber Apple / Terafab whitespace — no purple, no cream, no broadsheet clutter
 
 ## Ownership
 
 | Lane | Owns | Status |
 | --- | --- | --- |
 | **1** | Global tokens, **Helvetica Neue everywhere**, frosted sticky nav, hero clarity, About/Contact chrome, craft bar in this file | **DONE** |
-| **2** | Logos in-repo, Work (SelectMEP), Products (logos, badges, waitlist, imagery), strip, Stealth mark | DONE (sibling) |
+| **2** | Logos in-repo, Work (SelectMEP), Products (logos, badges, waitlist, imagery), strip, Stealth mark | DONE (sibling) — BuildFlo mark corrected |
 | **3** | LinkedIn feed cards (faithful light UI, 3-across) | DONE (sibling) |
-| **4 / QA** | Final screenshots + `full-page-desktop.png` @ 1440 with reveals forced visible | **DONE** — report `/cursor/stores/self/internal/portfolio-redesign-qa-report.md` |
+| **4 / QA** | Screenshots + `full-page-desktop.png` @ 1440 with reveals forced visible | Refresh after hero photo + logo |
+| **Hero photo** | LinkedIn headshot (`maciej-avatar.webp`, 200×200) circular beside name in hero, first viewport desktop+mobile | **DONE** |
 
 ## Shared tokens (Lane 1 source of truth)
 
@@ -70,3 +72,5 @@ LinkedIn-local (Lane 3): panel `#f3f2ef`, card `#fff`, hashtag `#0a66c2`, `--li-
 - Lane 2: logos + Work/Products + sterile follow-up
 - **Lane 1:** tokens + Helvetica Neue + frosted nav + hero clarity + craft bar; rebased onto sibling work
 - **Lane 4:** QA pass + screenshots + Anti-AI conflict report
+- **2026-12-01 — BuildFlo logo:** Removed wrong circular multicolour mark + light well (`buildflo.png` / `buildflo.co.uk/buildflo-logo.png`). Replaced with BF monogram from live `buildflo.co.uk/icon.png` as `buildflo-mark.svg` (+ PNG), lockup matching Amber/MEP Bank (no light box).
+- **2026-12-01 — Hero portrait:** `maciej-avatar.webp` (200×200 LinkedIn headshot) circular beside the hero name; display size ≤200px so it stays sharp; visible on first load desktop + mobile.
