@@ -30,6 +30,10 @@ jobs:
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          # GITHUB_TOKEN has pages:write; enable Actions-backed Pages if unset.
+          # Does not set a custom domain / CNAME.
+          enablement: true
 
       - name: Prepare publish directory
         run: |
