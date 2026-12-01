@@ -5,38 +5,58 @@
     el.textContent = year;
   });
 
-  const header = document.querySelector("[data-header]");
-  const onScroll = () => {
-    if (!header) return;
-    header.classList.toggle("is-scrolled", window.scrollY > 16);
-  };
-  onScroll();
-  window.addEventListener("scroll", onScroll, { passive: true });
-
   const toggle = document.querySelector("[data-menu-toggle]");
   const mobileNav = document.querySelector("[data-mobile-nav]");
-  if (toggle && mobileNav) {
-    const setOpen = (open) => {
-      toggle.setAttribute("aria-expanded", String(open));
-      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-      mobileNav.hidden = !open;
-      document.body.style.overflow = open ? "hidden" : "";
-    };
+  const setMenuOpen = (open) => {
+    if (!toggle || !mobileNav) return;
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    mobileNav.hidden = !open;
+    document.body.style.overflow = open ? "hidden" : "";
+  };
 
+  if (toggle && mobileNav) {
     toggle.addEventListener("click", () => {
       const open = toggle.getAttribute("aria-expanded") !== "true";
-      setOpen(open);
+      setMenuOpen(open);
     });
 
     mobileNav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => setOpen(false));
+      link.addEventListener("click", () => setMenuOpen(false));
     });
 
     window.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
-        setOpen(false);
+        setMenuOpen(false);
       }
     });
+  }
+
+  // Active section highlight for sticky nav
+  const navLinks = [...document.querySelectorAll("[data-nav-link]")];
+  const sectionIds = ["about", "work", "products", "linkedin", "contact"];
+  const sections = sectionIds
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+
+  const setActive = (id) => {
+    navLinks.forEach((link) => {
+      const href = link.getAttribute("href") || "";
+      link.classList.toggle("is-active", href === `#${id}`);
+    });
+  };
+
+  if (sections.length && "IntersectionObserver" in window) {
+    const spy = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+        if (visible[0]?.target?.id) setActive(visible[0].target.id);
+      },
+      { rootMargin: "-35% 0px -45% 0px", threshold: [0.08, 0.2, 0.4] }
+    );
+    sections.forEach((section) => spy.observe(section));
   }
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

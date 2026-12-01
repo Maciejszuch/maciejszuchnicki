@@ -30,18 +30,12 @@
     />
     <meta name="twitter:image" content="https://maciejszuchnicki.com/assets/images/og.jpg" />
 
-    <meta name="theme-color" content="#0a090d" />
+    <meta name="theme-color" content="#0b0b0c" />
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a090d'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='14' font-weight='700' fill='%23ffb400'%3EMS%3C/text%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Helvetica Neue,Helvetica,Arial,sans-serif' font-size='13' font-weight='700' fill='%23ffb400'%3EMS%3C/text%3E%3C/svg%3E"
     />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="styles.css" />
 
     <script type="application/ld+json">
@@ -75,19 +69,19 @@
   <body>
     <a class="skip" href="#main">Skip to content</a>
 
-    <header class="site-header" data-header>
+    <header class="site-header is-frosted" data-header>
       <a class="wordmark" href="#top">Maciej Szuchnicki</a>
 
-      <nav class="nav-desktop" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#work">Work</a>
-        <a href="#products">Products</a>
-        <a href="#linkedin">LinkedIn</a>
-        <a href="#contact">Contact</a>
+      <nav class="nav-desktop" aria-label="Primary" data-section-nav>
+        <a href="#about" data-nav-link>About</a>
+        <a href="#work" data-nav-link>Work</a>
+        <a href="#products" data-nav-link>Products</a>
+        <a href="#linkedin" data-nav-link>LinkedIn</a>
+        <a href="#contact" data-nav-link>Contact</a>
       </nav>
 
       <div class="header-actions">
-        <a class="header-cta" href="mailto:maciej@coppernova.co.uk">Email</a>
+        <a class="btn btn-primary header-contact" href="mailto:maciej@coppernova.co.uk">Contact</a>
         <button
           class="menu-toggle"
           type="button"
@@ -102,18 +96,14 @@
     </header>
 
     <div class="mobile-nav" id="mobile-nav" hidden data-mobile-nav>
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#products">Products</a>
-      <a href="#linkedin">LinkedIn</a>
-      <a href="#contact">Contact</a>
-      <a href="mailto:maciej@coppernova.co.uk">Email</a>
-      <a
-        href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/"
-        target="_blank"
-        rel="noopener noreferrer"
-        >LinkedIn profile</a
-      >
+      <nav class="mobile-nav-links" aria-label="Mobile" data-section-nav>
+        <a href="#about" data-nav-link>About</a>
+        <a href="#work" data-nav-link>Work</a>
+        <a href="#products" data-nav-link>Products</a>
+        <a href="#linkedin" data-nav-link>LinkedIn</a>
+        <a href="#contact" data-nav-link>Contact</a>
+      </nav>
+      <a class="btn btn-primary mobile-contact" href="mailto:maciej@coppernova.co.uk">Contact</a>
     </div>
 
     <main id="main">
@@ -141,8 +131,7 @@
             <span class="hero-name">Maciej Szuchnicki</span>
           </h1>
           <p class="hero-tagline reveal-hero">
-            <span class="tagline-line">A mechanical design engineer</span>
-            <span class="tagline-accent">who wants to change the industry.</span>
+            A mechanical design engineer who wants to change the industry.
           </p>
           <div class="hero-actions reveal-hero">
             <a class="btn btn-primary" href="#products">See products</a>
@@ -150,7 +139,7 @@
           </div>
         </div>
 
-        <a class="scroll-cue" href="#manifesto" aria-label="Scroll to explore">
+        <a class="scroll-cue" href="#about" aria-label="Scroll to about">
           <span class="scroll-cue-label">Scroll</span>
           <span class="scroll-cue-line" aria-hidden="true"></span>
         </a>

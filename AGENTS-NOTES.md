@@ -1,57 +1,71 @@
 # AGENTS-NOTES — parallel redesign on `cursor/portfolio-site-6582`
 
 PR: https://github.com/Maciejszuch/maciejszuchnicki/pull/1  
-**Anti-AI rules win** over clarity-brief conflicts for global chrome. Flag conflicts here.
+Last updated: 2026-12-01 · **Lane 1 DONE**
+
+## Craft bar (Maciej — all lanes)
+
+**Sterile, clean, dark-theme, obsessive attention to detail.** Calm precision — not busy spectacle.
+
+- Tight spacing rhythm (`--space-*` scale)
+- Hairline borders (`1px` / `var(--line)`), quiet surfaces, no glow blobs
+- Crisp type, high contrast, no muddy overlays
+- Minimal decoration; sharp geometry (no pill CTAs); amber sparingly
+- Motion: short opacity/transform; respect `prefers-reduced-motion`
 
 ## Ownership
 
 | Lane | Owns | Status |
 | --- | --- | --- |
-| 1 | Global type/colour/spacing, sticky nav, hero, About, Contact | (other lane) |
-| **2** | Logos in-repo, Work (SelectMEP), Products (logos, badges, waitlist, imagery), “Products I've built” strip, Stealth mark | **DONE — this push** |
-| 3 | LinkedIn feed cards (faithful light UI) | **DONE — `281ea7f` / notes below** |
-| QA | Final screenshot set + full-page | (other lane) |
+| **1** | Global tokens, **Helvetica Neue everywhere**, frosted sticky nav, hero clarity, About/Contact chrome, craft bar in this file | **DONE** |
+| **2** | Logos in-repo, Work (SelectMEP), Products (logos, badges, waitlist, imagery), strip, Stealth mark | DONE (sibling) |
+| **3** | LinkedIn feed cards (faithful light UI, 3-across) | DONE (sibling) |
+| **4 / QA** | Final screenshots + `full-page-desktop.png` @ 1440 with reveals forced visible | In progress |
 
-## Shared tokens (current)
+## Shared tokens (Lane 1 source of truth)
 
-- `--font-display: "Syne"` / `--font-body: "Outfit"` (Lane 2 **does not** globally switch to Helvetica/Arial)
-- Warm dark neutrals + `--amber: #ffb400`
-- `--gutter`, `--max: 1120px`, `--header-h: 4rem`
-- LinkedIn-local (Lane 3): panel `#f3f2ef`, card `#fff`, hashtag `#0a66c2`
+```css
+--font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+--font-display: var(--font);
+--font-body: var(--font);
+--text-display: clamp(3rem, 8.5vw, 5.75rem);
+--text-section: clamp(2rem, 4.5vw, 3.25rem);
+--bg: #0b0b0c; --bg-deep: #080809; --bg-raised: #121214;
+--text: #f3f3f2; --muted: rgba(243,243,242,0.64);
+--line: rgba(255,255,255,0.10); --amber: #ffb400;
+--space-1…9; --gutter; --max: 1120px; --header-h: 3.5rem; --radius: 0;
+```
 
-## Lane 2 decisions
+Nav frost (restrained, nav-only): `rgba(11,11,12,0.78)` + `blur(14px)` + hairline bottom.
 
-- Logos in `assets/images/logos/` (no hotlinks): `selectmep.png`, `buildflo.png`, `amber-favicon.svg`, `mepbank-mark.svg`
-- CIBSE / CIBSE YEN East Midlands: **omitted** — no clean public logo (404s / favicon-only)
-- Work shows SelectMEP logo; Products head = “Products I’ve built” + jump links + logo strip
-- Varied product compositions kept (editorial / rail / led) — not a repeated 3-card grid
-- Status badges remain sentence-case text labels; Stealth = lock + redacted mark only
-- Light `.logo-well` plates only where dark logos need contrast (functional, not card farm)
+LinkedIn-local (Lane 3): panel `#f3f2ef`, card `#fff`, hashtag `#0a66c2`, `--li-font` may mirror Helvetica inside cards.
 
-## Lane 3 decisions (LinkedIn) — preserved
-
-- Scope: `#linkedin` + `.linkedin` / `.li-*` + see-more JS
-- Faithful light LinkedIn cards on grey panel; Helvetica **scoped to cards only**
-- Real reaction counts only; cards link to profile (no invented per-post URLs)
-
-## Anti-AI conflict flags
+## Conflicts (Anti-AI wins where they clash)
 
 | Request | Anti-AI rule | Resolution |
 | --- | --- | --- |
-| Helvetica Neue / Arial **everywhere** | No Arial/Inter/Geist as site identity | **Anti-AI wins globally** — Lane 2 keeps Syne/Outfit; Lane 3 scopes Helvetica to LinkedIn cards only |
-| Frosted glass sticky nav | Glassmorphism smell | Lane 1; Lane 2 did not add glass to Work/Products |
-| LinkedIn light `#fff` cards | Dark coherence / avoid second look | **Lane 3 kept** — Maciej explicitly requested for that section |
-| LinkedIn blue hashtags | Amber-only accent | **Scoped inside cards**; amber CTA outside |
-| Product logo wells on light plates | Cards wrapping everything | **Allowed narrowly** for logo legibility on dark BG |
+| Helvetica Neue (+ Arial fallback) site-wide | No Inter/Roboto/**Arial**/Geist as *identity* | **Lane 1 keeps Helvetica Neue** as intentional single family (Maciej clarity + sterile Apple craft; hierarchy via weight/size). Arial is fallback only. Syne/Outfit removed. |
+| Heavy frosted-glass nav | Glassmorphism everywhere smell | **Restrained frost on sticky nav only** — high-opacity fill + light blur. No frosted Work/Products/Contact panels. |
+| Bright product-page hero vs ZHA cinematic | Brand-first cinematic full-bleed | **Keep full-bleed**; lifted veil brightness; cut muddy multi-radial glows; name stays dominant. |
+| LinkedIn white `#fff` cards | Dark coherence | **Lane 3 kept** — Maciej-explicit for that section only; do not bleed white chrome elsewhere. |
+| Product logo wells | Cards wrapping everything | **Lane 2** — allowed narrowly for logo legibility. |
+
+**Note:** An earlier Lane 2 note claimed Syne/Outfit should remain globally — that conflicted with Lane 1 ownership. **Lane 1 tokens win for global type.**
+
+## Lane 1 decisions
+
+1. Removed Google Syne/Outfit; Helvetica Neue stack everywhere.
+2. Sticky frosted nav: About · Work · Products · LinkedIn · Contact; **Contact** CTA (mailto); active section spy; mobile menu.
+3. Hero: clearer imagery, quieter veil, simpler tagline, restrained motion.
+4. Preserved Lane 2/3 regions on merge; LinkedIn CSS conflict resolved toward Lane 3 (`--li-*`).
 
 ## Handoffs
 
-- QA: capture Work (SelectMEP logo) + Products (logos/strip) after this lands
-- Other lanes: avoid rewriting `#work` / `#products`…`#stealth` unless coordinating
-- Open: higher-res avatar; per-post LinkedIn permalinks
+- **QA (Lane 4):** Capture nav/hero, about, work, products, LinkedIn, contact (desktop+mobile) + `full-page-desktop.png` — force `.reveal` / `.reveal-hero` visible first.
+- Lanes 2/3: avoid rewriting global `:root`, header, or hero without updating this file.
 
 ## Changelog
 
-- Lane 3: LinkedIn light feed + conflict notes
-- Lane 2: logos + Work/Products clarity redesign; merged notes with Lane 3
-- Lane 2 follow-up: sterile Work/Products pass — removed jump-nav clutter, quieter logo strip/hairlines, restrained uppercase micro-badges, softer stealth, crisper quieter imagery filters
+- Lane 3: LinkedIn light feed
+- Lane 2: logos + Work/Products + sterile follow-up
+- **Lane 1:** tokens + Helvetica Neue + frosted nav + hero clarity + craft bar; rebased onto sibling work
