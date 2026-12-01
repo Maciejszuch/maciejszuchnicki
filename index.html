@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maciej Szuchnicki — Mechanical Design Engineer & Software Developer</title>
+    <meta
+      name="description"
+      content="Maciej Szuchnicki is a UK mechanical design engineer (building services / MEP) and software developer building BuildFlo, Amber, MEP Bank, and tools to change the industry."
+    />
+    <meta name="author" content="Maciej Szuchnicki" />
+    <link rel="canonical" href="https://maciejszuchnicki.com/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://maciejszuchnicki.com/" />
+    <meta property="og:title" content="Maciej Szuchnicki — Mechanical Design Engineer & Software Developer" />
+    <meta
+      property="og:description"
+      content="UK mechanical design engineer and software developer building products for building services — BuildFlo, Amber, MEP Bank."
+    />
+    <meta property="og:image" content="https://maciejszuchnicki.com/assets/images/og.jpg" />
+    <meta property="og:site_name" content="Maciej Szuchnicki" />
+    <meta property="og:locale" content="en_GB" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Maciej Szuchnicki — Mechanical Design Engineer & Software Developer" />
+    <meta
+      name="twitter:description"
+      content="UK mechanical design engineer and software developer building products for building services."
+    />
+    <meta name="twitter:image" content="https://maciejszuchnicki.com/assets/images/og.jpg" />
+
+    <meta name="theme-color" content="#0b0b0c" />
+    <!-- GitHub Pages project site preview: https://maciejszuch.github.io/maciejszuchnicki/ -->
+    <base href="/maciejszuchnicki/" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Helvetica Neue,Helvetica,Arial,sans-serif' font-size='13' font-weight='700' fill='%23ffb400'%3EMS%3C/text%3E%3C/svg%3E"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Maciej Szuchnicki",
+        "url": "https://maciejszuchnicki.com/",
+        "jobTitle": "Mechanical Design Engineer & Software Developer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "SelectMEP",
+          "url": "https://selectmep.co.uk"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Nottingham",
+          "addressCountry": "GB"
+        },
+        "email": "mailto:maciej@coppernova.co.uk",
+        "sameAs": [
+          "https://www.linkedin.com/in/maciej-szuchnicki-bab835241/",
+          "https://buildflo.co.uk",
+          "https://amber-cad.com",
+          "https://mepbank.com"
+        ],
+        "image": "https://maciejszuchnicki.com/assets/images/maciej-avatar.jpg"
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header is-frosted" data-header>
+      <a class="wordmark" href="#top">Maciej Szuchnicki</a>
+
+      <nav class="nav-desktop" aria-label="Primary" data-section-nav>
+        <a href="#about" data-nav-link>About</a>
+        <a href="#work" data-nav-link>Work</a>
+        <a href="#products" data-nav-link>Products</a>
+        <a href="#linkedin" data-nav-link>LinkedIn</a>
+        <a href="#contact" data-nav-link>Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary header-contact" href="mailto:maciej@coppernova.co.uk">Contact</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open menu"
+          data-menu-toggle
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-nav" id="mobile-nav" hidden data-mobile-nav>
+      <nav class="mobile-nav-links" aria-label="Mobile" data-section-nav>
+        <a href="#about" data-nav-link>About</a>
+        <a href="#work" data-nav-link>Work</a>
+        <a href="#products" data-nav-link>Products</a>
+        <a href="#linkedin" data-nav-link>LinkedIn</a>
+        <a href="#contact" data-nav-link>Contact</a>
+      </nav>
+      <a class="btn btn-primary mobile-contact" href="mailto:maciej@coppernova.co.uk">Contact</a>
+    </div>
+
+    <main id="main">
+      <section class="hero" id="top" data-hero>
+        <div class="hero-stage" aria-hidden="true">
+          <div class="hero-kenburns">
+            <picture>
+              <source srcset="assets/images/hero-bg.webp" type="image/webp" />
+              <img
+                src="assets/images/hero-bg.jpg"
+                alt=""
+                width="2400"
+                height="1600"
+                fetchpriority="high"
+              />
+            </picture>
+          </div>
+          <div class="hero-veil"></div>
+          <div class="hero-grain"></div>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-identity reveal-hero">
+            <img
+              class="hero-portrait"
+              src="assets/images/maciej-avatar.webp"
+              alt="Portrait of Maciej Szuchnicki"
+              width="200"
+              height="200"
+              fetchpriority="high"
+            />
+            <p class="hero-eyebrow">Mechanical design engineer &amp; software developer</p>
+            <h1 class="hero-title">
+              <span class="hero-name">Maciej Szuchnicki</span>
+            </h1>
+          </div>
+          <p class="hero-tagline reveal-hero">
+            A mechanical design engineer who wants to change the industry.
+          </p>
+          <div class="hero-actions reveal-hero">
+            <a class="btn btn-primary" href="#products">See products</a>
+            <a class="text-link text-link-more hero-secondary" href="#work">Learn more</a>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#about" aria-label="Scroll to about">
+          <span class="scroll-cue-label">Scroll</span>
+          <span class="scroll-cue-line" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <section class="tile tile--deep manifesto" id="manifesto">
+        <div class="tile-inner tile-inner--narrow manifesto-inner reveal">
+          <p class="tile-eyebrow section-kicker">Purpose</p>
+          <h2 class="tile-title manifesto-title">
+            Building services runs on talent and late nights.
+            <span class="text-amber">The tooling should catch up.</span>
+          </h2>
+          <p class="tile-lede manifesto-lede">
+            I design MEP systems by day and build software for the jobs that steal hours from engineers —
+            drawing issues, standards lookups, sizing checks, onboarding, and the grind between design and delivery.
+          </p>
+        </div>
+      </section>
+
+      <section class="tile about" id="about">
+        <div class="tile-inner about-inner reveal">
+          <div class="about-photo">
+            <img
+              src="assets/images/maciej-avatar.webp"
+              alt="Portrait of Maciej Szuchnicki"
+              width="200"
+              height="200"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-copy">
+            <p class="tile-eyebrow section-kicker">About</p>
+            <h2 class="tile-title about-title">Engineer by training, developer by obsession.</h2>
+            <p class="about-body">
+              I design comfortable spaces for people — and build the software that should make that work faster.
+              Based in Nottingham, England, United Kingdom.
+            </p>
+            <p class="about-body">
+              On LinkedIn I’m running a daily
+              <strong>“Posting every day till Christmas”</strong>
+              series on AI and building services — ~3K followers.
+            </p>
+            <div class="about-actions">
+              <a
+                class="btn btn-secondary"
+                href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Follow on LinkedIn</a
+              >
+              <a class="text-link text-link-more" href="#linkedin">Read recent posts</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tile work" id="work">
+        <div class="product-copy reveal">
+          <p class="tile-eyebrow">Work</p>
+          <a
+            class="employer-logo"
+            href="https://selectmep.co.uk"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="SelectMEP"
+          >
+            <img
+              src="assets/images/logos/selectmep.png"
+              alt="SelectMEP"
+              width="220"
+              height="50"
+              loading="lazy"
+            />
+          </a>
+          <h2 class="tile-title product-headline">Mechanical design.<br />SelectMEP.</h2>
+          <p class="tile-lede product-subhead">Building services / MEP · Nottingham, UK</p>
+          <p class="product-body">
+            Designing building services at
+            <a class="inline-link" href="https://selectmep.co.uk" target="_blank" rel="noopener noreferrer">SelectMEP</a>,
+            a specialist M&amp;E consultancy — and shipping software for the same industry after hours.
+          </p>
+          <a
+            class="text-link text-link-more"
+            href="https://selectmep.co.uk"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Learn more</a
+          >
+        </div>
+        <figure class="product-media reveal" data-parallax>
+          <img
+            src="assets/images/pexels-hvac-hall.webp"
+            alt="Industrial interior with exposed HVAC ductwork"
+            width="1600"
+            height="1067"
+            loading="lazy"
+          />
+        </figure>
+      </section>
+
+      <section class="tile tile--deep products-head" id="products">
+        <div class="tile-inner products-head-inner reveal">
+          <p class="tile-eyebrow">Products</p>
+          <h2 class="tile-title products-head-title">Built for MEP.</h2>
+          <p class="tile-lede products-head-lede">
+            Four bets on a faster industry — each one idea, built by someone who still does the job.
+          </p>
+          <ul class="logo-strip" aria-label="Products I've built">
+            <li>
+              <a class="logo-strip-item" href="#buildflo" aria-label="BuildFlo">
+                <span class="brand-lockup">
+                  <img src="assets/images/logos/buildflo-mark.svg" alt="" width="36" height="14" />
+                  <span>BuildFlo</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="logo-strip-item" href="#amber" aria-label="Amber">
+                <span class="brand-lockup">
+                  <img src="assets/images/logos/amber-favicon.svg" alt="" width="22" height="22" />
+                  <span>Amber</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="logo-strip-item" href="#mepbank" aria-label="MEP Bank">
+                <span class="brand-lockup">
+                  <img src="assets/images/logos/mepbank-mark.svg" alt="" width="22" height="22" />
+                  <span>MEP Bank</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="logo-strip-item logo-strip-stealth" href="#stealth" aria-label="Stealth project">
+                <span class="stealth-lock-mark" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="4" y="10" width="16" height="11" rx="1" />
+                    <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+                  </svg>
+                </span>
+                <span>Stealth</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <article class="tile product-tile" id="buildflo">
+        <div class="product-copy reveal">
+          <p class="status-badge status-testing">In testing</p>
+          <div class="product-brand">
+            <span class="brand-lockup brand-lockup-lg">
+              <img src="assets/images/logos/buildflo-mark.svg" alt="" width="44" height="16" />
+              <span>BuildFlo</span>
+            </span>
+          </div>
+          <h3 class="tile-title product-headline">General AI guesses.<br />BuildFlo checks.</h3>
+          <p class="product-body">
+            The AI workspace for UK building services design — regulations with sources,
+            system sizing, drawing checks, and project flow in one place.
+          </p>
+          <div class="product-actions">
+            <a
+              class="btn btn-primary"
+              href="https://buildflo.co.uk"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Join waitlist</a
+            >
+            <a
+              class="text-link text-link-more"
+              href="https://buildflo.co.uk"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Learn more</a
+            >
+          </div>
+        </div>
+        <figure class="product-media reveal">
+          <img
+            src="assets/images/shot-buildflo.webp"
+            alt="Live screenshot of the BuildFlo website"
+            width="1440"
+            height="900"
+            loading="lazy"
+          />
+        </figure>
+      </article>
+
+      <article class="tile tile--deep product-tile" id="amber">
+        <div class="product-copy reveal">
+          <p class="status-badge status-beta">Testing / Beta</p>
+          <div class="product-brand">
+            <span class="brand-lockup brand-lockup-lg">
+              <img src="assets/images/logos/amber-favicon.svg" alt="" width="36" height="36" />
+              <span>Amber</span>
+            </span>
+          </div>
+          <h3 class="tile-title product-headline">Issue day.<br />Minutes, not hours.</h3>
+          <p class="product-body">
+            Drop AutoCAD drawings and Revit models onto Amber. Layouts and sheets come out as PDFs —
+            revisions upped, named, filed. Runs 100% on your PC.
+          </p>
+          <div class="product-actions">
+            <a
+              class="btn btn-secondary"
+              href="https://amber-cad.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Visit Amber</a
+            >
+            <a
+              class="text-link text-link-more"
+              href="https://amber-cad.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Learn more</a
+            >
+          </div>
+        </div>
+        <figure class="product-media reveal">
+          <img
+            src="assets/images/shot-amber.webp"
+            alt="Live screenshot of the Amber website"
+            width="1440"
+            height="900"
+            loading="lazy"
+          />
+        </figure>
+      </article>
+
+      <article class="tile product-tile" id="mepbank">
+        <div class="product-copy reveal">
+          <p class="status-badge status-building">Building</p>
+          <div class="product-brand">
+            <span class="brand-lockup brand-lockup-lg">
+              <img src="assets/images/logos/mepbank-mark.svg" alt="" width="40" height="40" />
+              <span>MEP Bank</span>
+            </span>
+          </div>
+          <h3 class="tile-title product-headline">Get graduates<br />billable faster.</h3>
+          <p class="product-body">
+            Pathways, how-tos, and calculators so day-one questions stop burning seniors —
+            and new starters get on track to billable work.
+          </p>
+          <div class="product-actions">
+            <a
+              class="btn btn-secondary"
+              href="https://mepbank.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Visit MEP Bank</a
+            >
+            <a
+              class="text-link text-link-more"
+              href="https://mepbank.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Learn more</a
+            >
+          </div>
+        </div>
+        <figure class="product-media reveal">
+          <img
+            src="assets/images/shot-mepbank.webp"
+            alt="Live screenshot of the MEP Bank website"
+            width="1440"
+            height="900"
+            loading="lazy"
+          />
+        </figure>
+      </article>
+
+      <article class="tile stealth" id="stealth" aria-labelledby="stealth-title">
+        <div class="stealth-inner reveal">
+          <p class="status-badge status-stealth">Building in stealth</p>
+          <div class="stealth-lock-mark stealth-lock-mark-lg" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="4" y="10" width="16" height="11" rx="1" />
+              <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+            </svg>
+          </div>
+          <h3 class="stealth-title" id="stealth-title">
+            <span class="redacted" aria-hidden="true">████████████</span>
+            <span class="sr-only">Classified project</span>
+          </h3>
+          <p class="stealth-label" aria-hidden="true">Project redacted</p>
+          <p class="stealth-teaser">
+            Something classified is taking shape.
+            <span class="stealth-muted">Details stay dark until they’re ready to see light.</span>
+          </p>
+        </div>
+      </article>
+
+      <section class="linkedin" id="linkedin">
+        <div class="linkedin-inner">
+          <div class="linkedin-head reveal">
+            <p class="section-kicker">LinkedIn</p>
+            <h2 class="linkedin-title">Every day.<br />Till Christmas.</h2>
+            <p class="linkedin-lede">
+              AI and building services, posted daily from Nottingham. ~3K followers.
+            </p>
+            <div class="linkedin-cta">
+              <a
+                class="btn btn-primary"
+                href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Follow on LinkedIn</a
+              >
+              <a
+                class="text-link"
+                href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View profile&nbsp;›</a
+              >
+            </div>
+          </div>
+
+          <div class="li-panel reveal">
+            <div class="li-feed">
+              <!-- Post a -->
+              <article class="li-card">
+                <header class="li-card-head">
+                  <a
+                    class="li-avatar-link"
+                    href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      class="li-avatar"
+                      src="assets/images/maciej-avatar.webp"
+                      alt=""
+                      width="48"
+                      height="48"
+                      loading="lazy"
+                    />
+                  </a>
+                  <div class="li-meta">
+                    <p class="li-name">
+                      <a
+                        href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Maciej Szuchnicki</a
+                      >
+                    </p>
+                    <p class="li-headline">
+                      Engineer by training, developer by obsession. I design comfortable spaces for…
+                    </p>
+                    <p class="li-time">
+                      1d ·
+                      <span class="li-globe" aria-hidden="true" title="Public">
+                        <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor">
+                          <path
+                            d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1Zm5.2 4H10.7a11.3 11.3 0 0 0-1-3.1A5.52 5.52 0 0 1 13.2 5ZM8 2.1c.5.8.9 1.8 1.2 2.9H6.8C7.1 3.9 7.5 2.9 8 2.1ZM2.8 9A5.5 5.5 0 0 1 2.1 8c0-.3 0-.7.1-1h3.1A13 13 0 0 0 5 9H2.8Zm.4 1h2.6c.1.7.3 1.4.5 2.1A5.52 5.52 0 0 1 3.2 10Zm2.6-5H2.9A5.52 5.52 0 0 1 5.9 2.9C5.6 3.6 5.4 4.3 5.8 5Zm.7 1h3.5c.1.7.1 1.3.1 2s0 1.3-.1 2H6.1A14 14 0 0 1 6 8c0-.7.1-1.3.2-2Zm.4 6.1A11.3 11.3 0 0 1 5.8 11h2.9a11.3 11.3 0 0 1-1.1 3.1 5.4 5.4 0 0 1-.2 0Zm4.1-1.1c.2-.7.4-1.4.5-2.1h2.6a5.52 5.52 0 0 1-3.1 2.1Zm.6-3.1c0-.7 0-1.3-.1-2h3.1c.1.3.1.7.1 1s0 .7-.1 1h-3Z"
+                          />
+                        </svg>
+                      </span>
+                    </p>
+                  </div>
+                </header>
+                <div class="li-body" data-expandable>
+                  <p class="li-text" data-preview>
+                    Advent Calendar for M&amp;E engineers - Door 1. 1 of 24 days of making you a Better Engineer! Instead of PDFing each drawing sheet individually for 20 drawing files, Amber does that for you with a simple drag and drop. It also renames your drawings for you to your standard. I've been using it at work and its literally saved me countless hours, so i thought id share to those who haven't heard of it yet. Link is in the comments...
+                    <span class="li-tags">#cad #MEP #builtenvironment #construction #fastengineer</span>
+                  </p>
+                  <button type="button" class="li-more" data-more hidden>…more</button>
+                </div>
+                <div class="li-social">
+                  <div class="li-reactions">
+                    <span class="li-rx-icons" aria-hidden="true">
+                      <span class="li-rx li-rx-like"></span>
+                      <span class="li-rx li-rx-celebrate"></span>
+                      <span class="li-rx li-rx-insightful"></span>
+                    </span>
+                    <span>2</span>
+                  </div>
+                  <div class="li-counts">
+                    <span>1 comment</span>
+                  </div>
+                </div>
+                <div class="li-actions">
+                  <a
+                    class="li-action"
+                    href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path
+                        d="M19.5 10.5c0-2.1-1.7-3.8-3.8-3.8-.9 0-1.7.3-2.3.8-.7-2.2-2.8-3.8-5.2-3.8-3 0-5.5 2.5-5.5 5.5 0 .3 0 .7.1 1H2v8.3h16.8V12c.4-.4.7-1 .7-1.5Zm-2.7 7.3H3.9v-5.5h1.7l.3 1.4h9l.3-1.4h1.6v5.5Zm0-6.9h-1.1l-.4 1.8H6.8l-.4-1.8H4.2c0-2.2 1.8-4 4-4 1.6 0 3 1 3.6 2.4l.3.8h1.4c1.2 0 2.2 1 2.2 2.2 0 .2 0 .4-.1.6Z"
+                      />
+                    </svg>
+                    Like
+                  </a>
+                  <a
+                    class="li-action"
+                    href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path
+                        d="M7 9h10V7H7v2Zm0 3h7v-2H7v2Zm10.5-8h-11A2.5 2.5 0 0 0 4 6.5v8A2.5 2.5 0 0 0 6.5 17H8v3.5L13.5 17h4A2.5 2.5 0 0 0 20 14.5v-8A2.5 2.5 0 0 0 17.5 4Z"
+                      />
+                    </svg>
+                    Comment
+                  </a>
+                  <a
+                    class="li-action"
+                    href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M13.5 4 20 10.5 13.5 17v-4H8v4L1.5 10.5 8 4v4h5.5V4Z" />
+                    </svg>
+                    Repost
+                  </a>
+                  <a
+                    class="li-action"
+                    href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M21 3 3 10.5l7 2.5L21 3Zm-9.5 11.2L9 12l-5 1.7 7.5 7.3V14.2Z" />
+                    </svg>
+                    Send
+                  </a>
+                </div>
+              </article>
+
+              <!-- Post b -->
+              <article class="li-card">
+                <header class="li-card-head">
+                  <a
+                    class="li-avatar-link"
+                    href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img class="li-avatar" src="assets/images/maciej-avatar.webp" alt="" width="48" height="48" loading="lazy" />
+                  </a>
+                  <div class="li-meta">
+                    <p class="li-name">
+                      <a href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"
+                        >Maciej Szuchnicki</a
+                      >
+                    </p>
+                    <p class="li-headline">
+                      Engineer by training, developer by obsession. I design comfortable spaces for…
+                    </p>
+                    <p class="li-time">
+                      1d ·
+                      <span class="li-globe" aria-hidden="true">
+                        <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor">
+                          <path
+                            d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1Zm5.2 4H10.7a11.3 11.3 0 0 0-1-3.1A5.52 5.52 0 0 1 13.2 5ZM8 2.1c.5.8.9 1.8 1.2 2.9H6.8C7.1 3.9 7.5 2.9 8 2.1ZM2.8 9A5.5 5.5 0 0 1 2.1 8c0-.3 0-.7.1-1h3.1A13 13 0 0 0 5 9H2.8Zm.4 1h2.6c.1.7.3 1.4.5 2.1A5.52 5.52 0 0 1 3.2 10Zm2.6-5H2.9A5.52 5.52 0 0 1 5.9 2.9C5.6 3.6 5.4 4.3 5.8 5Zm.7 1h3.5c.1.7.1 1.3.1 2s0 1.3-.1 2H6.1A14 14 0 0 1 6 8c0-.7.1-1.3.2-2Zm.4 6.1A11.3 11.3 0 0 1 5.8 11h2.9a11.3 11.3 0 0 1-1.1 3.1 5.4 5.4 0 0 1-.2 0Zm4.1-1.1c.2-.7.4-1.4.5-2.1h2.6a5.52 5.52 0 0 1-3.1 2.1Zm.6-3.1c0-.7 0-1.3-.1-2h3.1c.1.3.1.7.1 1s0 .7-.1 1h-3Z"
+                          />
+                        </svg>
+                      </span>
+                    </p>
+                  </div>
+                </header>
+                <div class="li-body" data-expandable>
+                  <p class="li-text" data-preview>
+                    I guarantee the UK's top-rated office isn't a new build. ... It's a 1970s office in Sunbury-on-Thames. It started with single glazing. On 23 November, CIBSE confirmed it. First UK building to hit 6 Star NABERS. Energy use down 42% since its first rating. No magic fix. Five years of small, measured changes. A digital twin guided the decisions. ... The model pointed the way. A person kept the savings. AI works the same way. Tools suggest. Engineers own the result. ...
+                    <span class="li-tags">#BuildingServices #Retrofit #AI</span>
+                  </p>
+                  <button type="button" class="li-more" data-more hidden>…more</button>
+                </div>
+                <div class="li-actions">
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.5 10.5c0-2.1-1.7-3.8-3.8-3.8-.9 0-1.7.3-2.3.8-.7-2.2-2.8-3.8-5.2-3.8-3 0-5.5 2.5-5.5 5.5 0 .3 0 .7.1 1H2v8.3h16.8V12c.4-.4.7-1 .7-1.5Zm-2.7 7.3H3.9v-5.5h1.7l.3 1.4h9l.3-1.4h1.6v5.5Zm0-6.9h-1.1l-.4 1.8H6.8l-.4-1.8H4.2c0-2.2 1.8-4 4-4 1.6 0 3 1 3.6 2.4l.3.8h1.4c1.2 0 2.2 1 2.2 2.2 0 .2 0 .4-.1.6Z"/></svg>Like</a>
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 9h10V7H7v2Zm0 3h7v-2H7v2Zm10.5-8h-11A2.5 2.5 0 0 0 4 6.5v8A2.5 2.5 0 0 0 6.5 17H8v3.5L13.5 17h4A2.5 2.5 0 0 0 20 14.5v-8A2.5 2.5 0 0 0 17.5 4Z"/></svg>Comment</a>
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 4 20 10.5 13.5 17v-4H8v4L1.5 10.5 8 4v4h5.5V4Z"/></svg>Repost</a>
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5L21 3Zm-9.5 11.2L9 12l-5 1.7 7.5 7.3V14.2Z"/></svg>Send</a>
+                </div>
+              </article>
+
+              <!-- Post c -->
+              <article class="li-card">
+                <header class="li-card-head">
+                  <a class="li-avatar-link" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer">
+                    <img class="li-avatar" src="assets/images/maciej-avatar.webp" alt="" width="48" height="48" loading="lazy" />
+                  </a>
+                  <div class="li-meta">
+                    <p class="li-name">
+                      <a href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer">Maciej Szuchnicki</a>
+                    </p>
+                    <p class="li-headline">Engineer by training, developer by obsession. I design comfortable spaces for…</p>
+                    <p class="li-time">
+                      1d ·
+                      <span class="li-globe" aria-hidden="true">
+                        <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1Zm5.2 4H10.7a11.3 11.3 0 0 0-1-3.1A5.52 5.52 0 0 1 13.2 5ZM8 2.1c.5.8.9 1.8 1.2 2.9H6.8C7.1 3.9 7.5 2.9 8 2.1ZM2.8 9A5.5 5.5 0 0 1 2.1 8c0-.3 0-.7.1-1h3.1A13 13 0 0 0 5 9H2.8Zm.4 1h2.6c.1.7.3 1.4.5 2.1A5.52 5.52 0 0 1 3.2 10Zm2.6-5H2.9A5.52 5.52 0 0 1 5.9 2.9C5.6 3.6 5.4 4.3 5.8 5Zm.7 1h3.5c.1.7.1 1.3.1 2s0 1.3-.1 2H6.1A14 14 0 0 1 6 8c0-.7.1-1.3.2-2Zm.4 6.1A11.3 11.3 0 0 1 5.8 11h2.9a11.3 11.3 0 0 1-1.1 3.1 5.4 5.4 0 0 1-.2 0Zm4.1-1.1c.2-.7.4-1.4.5-2.1h2.6a5.52 5.52 0 0 1-3.1 2.1Zm.6-3.1c0-.7 0-1.3-.1-2h3.1c.1.3.1.7.1 1s0 .7-.1 1h-3Z"/></svg>
+                      </span>
+                    </p>
+                  </div>
+                </header>
+                <div class="li-body" data-expandable>
+                  <p class="li-text" data-preview>
+                    Nobody gets 4 hours back in one go. You get it 5 minutes at a time. 4 hours a week sounds like a big efficiency project. It isn't. It's 48 lots of 5 minutes. About 10 a day. Renaming drawings for an issue. Retyping the same schedule into a report. Hunting for the latest revision. ... AI and small tools aren't about replacing the engineer. They're about clawing back the 5 minutes that never felt worth fixing.
+                  </p>
+                  <button type="button" class="li-more" data-more hidden>…more</button>
+                </div>
+                <div class="li-social">
+                  <div class="li-reactions">
+                    <span class="li-rx-icons" aria-hidden="true">
+                      <span class="li-rx li-rx-like"></span>
+                      <span class="li-rx li-rx-celebrate"></span>
+                    </span>
+                    <span>2</span>
+                  </div>
+                </div>
+                <div class="li-actions">
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.5 10.5c0-2.1-1.7-3.8-3.8-3.8-.9 0-1.7.3-2.3.8-.7-2.2-2.8-3.8-5.2-3.8-3 0-5.5 2.5-5.5 5.5 0 .3 0 .7.1 1H2v8.3h16.8V12c.4-.4.7-1 .7-1.5Zm-2.7 7.3H3.9v-5.5h1.7l.3 1.4h9l.3-1.4h1.6v5.5Zm0-6.9h-1.1l-.4 1.8H6.8l-.4-1.8H4.2c0-2.2 1.8-4 4-4 1.6 0 3 1 3.6 2.4l.3.8h1.4c1.2 0 2.2 1 2.2 2.2 0 .2 0 .4-.1.6Z"/></svg>Like</a>
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 9h10V7H7v2Zm0 3h7v-2H7v2Zm10.5-8h-11A2.5 2.5 0 0 0 4 6.5v8A2.5 2.5 0 0 0 6.5 17H8v3.5L13.5 17h4A2.5 2.5 0 0 0 20 14.5v-8A2.5 2.5 0 0 0 17.5 4Z"/></svg>Comment</a>
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 4 20 10.5 13.5 17v-4H8v4L1.5 10.5 8 4v4h5.5V4Z"/></svg>Repost</a>
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5L21 3Zm-9.5 11.2L9 12l-5 1.7 7.5 7.3V14.2Z"/></svg>Send</a>
+                </div>
+              </article>
+
+              <!-- Post d -->
+              <article class="li-card">
+                <header class="li-card-head">
+                  <a class="li-avatar-link" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer">
+                    <img class="li-avatar" src="assets/images/maciej-avatar.webp" alt="" width="48" height="48" loading="lazy" />
+                  </a>
+                  <div class="li-meta">
+                    <p class="li-name">
+                      <a href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer">Maciej Szuchnicki</a>
+                    </p>
+                    <p class="li-headline">Engineer by training, developer by obsession. I design comfortable spaces for…</p>
+                    <p class="li-time">
+                      1d ·
+                      <span class="li-globe" aria-hidden="true">
+                        <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1Zm5.2 4H10.7a11.3 11.3 0 0 0-1-3.1A5.52 5.52 0 0 1 13.2 5ZM8 2.1c.5.8.9 1.8 1.2 2.9H6.8C7.1 3.9 7.5 2.9 8 2.1ZM2.8 9A5.5 5.5 0 0 1 2.1 8c0-.3 0-.7.1-1h3.1A13 13 0 0 0 5 9H2.8Zm.4 1h2.6c.1.7.3 1.4.5 2.1A5.52 5.52 0 0 1 3.2 10Zm2.6-5H2.9A5.52 5.52 0 0 1 5.9 2.9C5.6 3.6 5.4 4.3 5.8 5Zm.7 1h3.5c.1.7.1 1.3.1 2s0 1.3-.1 2H6.1A14 14 0 0 1 6 8c0-.7.1-1.3.2-2Zm.4 6.1A11.3 11.3 0 0 1 5.8 11h2.9a11.3 11.3 0 0 1-1.1 3.1 5.4 5.4 0 0 1-.2 0Zm4.1-1.1c.2-.7.4-1.4.5-2.1h2.6a5.52 5.52 0 0 1-3.1 2.1Zm.6-3.1c0-.7 0-1.3-.1-2h3.1c.1.3.1.7.1 1s0 .7-.1 1h-3Z"/></svg>
+                      </span>
+                    </p>
+                  </div>
+                </header>
+                <div class="li-body" data-expandable>
+                  <p class="li-text" data-preview>
+                    Every drawing we issue has a box that says "Checked by". AI just got one too. ... Designed by. Checked by. Approved by. Three names, because one person can miss things. AI can now be the first name in that box. ... But it can't be the second name. ... So be honest: in your team, who checks the AI's work before your name goes on the drawing?
+                  </p>
+                  <button type="button" class="li-more" data-more hidden>…more</button>
+                </div>
+                <div class="li-social">
+                  <div class="li-reactions">
+                    <span class="li-rx-icons" aria-hidden="true"><span class="li-rx li-rx-like"></span></span>
+                    <span>1</span>
+                  </div>
+                </div>
+                <div class="li-actions">
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.5 10.5c0-2.1-1.7-3.8-3.8-3.8-.9 0-1.7.3-2.3.8-.7-2.2-2.8-3.8-5.2-3.8-3 0-5.5 2.5-5.5 5.5 0 .3 0 .7.1 1H2v8.3h16.8V12c.4-.4.7-1 .7-1.5Zm-2.7 7.3H3.9v-5.5h1.7l.3 1.4h9l.3-1.4h1.6v5.5Zm0-6.9h-1.1l-.4 1.8H6.8l-.4-1.8H4.2c0-2.2 1.8-4 4-4 1.6 0 3 1 3.6 2.4l.3.8h1.4c1.2 0 2.2 1 2.2 2.2 0 .2 0 .4-.1.6Z"/></svg>Like</a>
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 9h10V7H7v2Zm0 3h7v-2H7v2Zm10.5-8h-11A2.5 2.5 0 0 0 4 6.5v8A2.5 2.5 0 0 0 6.5 17H8v3.5L13.5 17h4A2.5 2.5 0 0 0 20 14.5v-8A2.5 2.5 0 0 0 17.5 4Z"/></svg>Comment</a>
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 4 20 10.5 13.5 17v-4H8v4L1.5 10.5 8 4v4h5.5V4Z"/></svg>Repost</a>
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5L21 3Zm-9.5 11.2L9 12l-5 1.7 7.5 7.3V14.2Z"/></svg>Send</a>
+                </div>
+              </article>
+
+              <!-- Post e -->
+              <article class="li-card">
+                <header class="li-card-head">
+                  <a class="li-avatar-link" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer">
+                    <img class="li-avatar" src="assets/images/maciej-avatar.webp" alt="" width="48" height="48" loading="lazy" />
+                  </a>
+                  <div class="li-meta">
+                    <p class="li-name">
+                      <a href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer">Maciej Szuchnicki</a>
+                    </p>
+                    <p class="li-headline">Engineer by training, developer by obsession. I design comfortable spaces for…</p>
+                    <p class="li-time">
+                      1d ·
+                      <span class="li-globe" aria-hidden="true">
+                        <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1Zm5.2 4H10.7a11.3 11.3 0 0 0-1-3.1A5.52 5.52 0 0 1 13.2 5ZM8 2.1c.5.8.9 1.8 1.2 2.9H6.8C7.1 3.9 7.5 2.9 8 2.1ZM2.8 9A5.5 5.5 0 0 1 2.1 8c0-.3 0-.7.1-1h3.1A13 13 0 0 0 5 9H2.8Zm.4 1h2.6c.1.7.3 1.4.5 2.1A5.52 5.52 0 0 1 3.2 10Zm2.6-5H2.9A5.52 5.52 0 0 1 5.9 2.9C5.6 3.6 5.4 4.3 5.8 5Zm.7 1h3.5c.1.7.1 1.3.1 2s0 1.3-.1 2H6.1A14 14 0 0 1 6 8c0-.7.1-1.3.2-2Zm.4 6.1A11.3 11.3 0 0 1 5.8 11h2.9a11.3 11.3 0 0 1-1.1 3.1 5.4 5.4 0 0 1-.2 0Zm4.1-1.1c.2-.7.4-1.4.5-2.1h2.6a5.52 5.52 0 0 1-3.1 2.1Zm.6-3.1c0-.7 0-1.3-.1-2h3.1c.1.3.1.7.1 1s0 .7-.1 1h-3Z"/></svg>
+                      </span>
+                    </p>
+                  </div>
+                </header>
+                <div class="li-body" data-expandable>
+                  <p class="li-text" data-preview>
+                    Even Passivhaus buildings may need cooling now. On 17 November, CIBSE and the Passivhaus Trust announced they're writing new guidance on active cooling in low-energy and Passivhaus buildings. ... Rules of thumb have a shelf life. ... AI is very good at repeating the answer it was trained on. It won't tell you the guidance changed last week.
+                  </p>
+                  <button type="button" class="li-more" data-more hidden>…more</button>
+                </div>
+                <div class="li-social">
+                  <div class="li-reactions">
+                    <span class="li-rx-icons" aria-hidden="true"><span class="li-rx li-rx-like"></span></span>
+                    <span>1</span>
+                  </div>
+                </div>
+                <div class="li-actions">
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.5 10.5c0-2.1-1.7-3.8-3.8-3.8-.9 0-1.7.3-2.3.8-.7-2.2-2.8-3.8-5.2-3.8-3 0-5.5 2.5-5.5 5.5 0 .3 0 .7.1 1H2v8.3h16.8V12c.4-.4.7-1 .7-1.5Zm-2.7 7.3H3.9v-5.5h1.7l.3 1.4h9l.3-1.4h1.6v5.5Zm0-6.9h-1.1l-.4 1.8H6.8l-.4-1.8H4.2c0-2.2 1.8-4 4-4 1.6 0 3 1 3.6 2.4l.3.8h1.4c1.2 0 2.2 1 2.2 2.2 0 .2 0 .4-.1.6Z"/></svg>Like</a>
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 9h10V7H7v2Zm0 3h7v-2H7v2Zm10.5-8h-11A2.5 2.5 0 0 0 4 6.5v8A2.5 2.5 0 0 0 6.5 17H8v3.5L13.5 17h4A2.5 2.5 0 0 0 20 14.5v-8A2.5 2.5 0 0 0 17.5 4Z"/></svg>Comment</a>
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 4 20 10.5 13.5 17v-4H8v4L1.5 10.5 8 4v4h5.5V4Z"/></svg>Repost</a>
+                  <a class="li-action" href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 3 3 10.5l7 2.5L21 3Zm-9.5 11.2L9 12l-5 1.7 7.5 7.3V14.2Z"/></svg>Send</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-inner reveal">
+          <p class="section-kicker">Contact</p>
+          <h2 class="contact-title">Say hello.</h2>
+          <p class="contact-lede">
+            Products, collaborations, or MEP tooling — one email.
+          </p>
+          <a class="contact-email" href="mailto:maciej@coppernova.co.uk">maciej@coppernova.co.uk</a>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:maciej@coppernova.co.uk">Email Maciej</a>
+            <a
+              class="text-link"
+              href="https://www.linkedin.com/in/maciej-szuchnicki-bab835241/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn&nbsp;›</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#top">Maciej Szuchnicki</a>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#buildflo">BuildFlo</a>
+        <a href="#linkedin">LinkedIn</a>
+        <a href="mailto:maciej@coppernova.co.uk">Email</a>
+      </nav>
+      <p class="footer-copy">© <span data-year></span> · Nottingham, UK</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

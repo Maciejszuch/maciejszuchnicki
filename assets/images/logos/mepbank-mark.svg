@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 328" role="img" aria-label="MEP Bank">
+  <!-- Amber fill + uniform black outline (single stroke-width, round joins) -->
+  <g
+    fill="#F0A010"
+    stroke="#000000"
+    stroke-width="18"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+    paint-order="stroke fill"
+  >
+    <!-- Three soft ascending steps -->
+    <path
+      d="
+        M 42 252
+        C 42 236 54 224 70 224
+        H 96
+        C 110 224 115 212 115 198
+        V 174
+        C 115 160 126 156 140 156
+        H 186
+        C 200 156 205 145 205 131
+        V 114
+        C 205 100 217 96 231 96
+        H 286
+        C 302 96 310 108 310 124
+        V 278
+        C 310 294 298 303 282 303
+        H 58
+        C 42 303 42 288 42 272
+        Z
+      "
+    />
+    <circle cx="264.6" cy="52.4" r="28" />
+  </g>
+</svg>

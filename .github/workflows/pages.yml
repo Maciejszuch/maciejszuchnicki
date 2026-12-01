@@ -1,0 +1,81 @@
+# Deploy static portfolio preview from the PR branch to GitHub Pages.
+# Target: https://maciejszuch.github.io/maciejszuchnicki/
+# Does not set a custom domain / CNAME.
+#
+# One-time repo admin step (GITHUB_TOKEN cannot create the Pages site):
+#   Settings → Pages → Build and deployment → Source: GitHub Actions
+#
+# Do not attach environment: github-pages until Pages exists — that environment
+# fails the job before steps when the site is not provisioned.
+name: Deploy GitHub Pages preview
+
+on:
+  push:
+    branches:
+      - cursor/portfolio-site-6582
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-preview
+  cancel-in-progress: true
+
+jobs:
+  # Always-green gate: probe whether Pages is configured for this repo.
+  check-pages:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.probe.outputs.ready }}
+    steps:
+      - name: Probe Pages site
+        id: probe
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          code=$(curl -sS -o /tmp/pages.json -w "%{http_code}" \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "https://api.github.com/repos/${{ github.repository }}/pages")
+          echo "Pages API HTTP ${code}"
+          if [ "${code}" = "200" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::GitHub Pages is not enabled (HTTP ${code}). Repo admin: Settings → Pages → Build and deployment → Source: GitHub Actions. Preview URL after enable: https://maciejszuch.github.io/maciejszuchnicki/"
+            cat /tmp/pages.json || true
+          fi
+
+  deploy:
+    needs: check-pages
+    if: needs.check-pages.outputs.ready == 'true'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare publish directory
+        run: |
+          mkdir -p _site
+          cp index.html styles.css script.js _site/
+          cp -R assets _site/assets
+          # Explicitly omit CNAME / custom domain for preview-only deploys.
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
