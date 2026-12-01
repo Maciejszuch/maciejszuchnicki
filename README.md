@@ -34,11 +34,11 @@ Open [http://localhost:8080](http://localhost:8080).
 
 Upload or publish the repo root (or at least `index.html`, `styles.css`, `script.js`, and `assets/`) to any static host:
 
-- **GitHub Pages** — Settings → Pages → deploy from `main`
+- **GitHub Pages (live PR preview)** — Actions workflow `.github/workflows/pages.yml` deploys branch `cursor/portfolio-site-6582` to [https://maciejszuch.github.io/maciejszuchnicki/](https://maciejszuch.github.io/maciejszuchnicki/). One-time repo setup: **Settings → Pages → Build and deployment → Source: GitHub Actions** (do not add a custom domain / CNAME for this preview). The site uses `<base href="/maciejszuchnicki/">` so CSS/JS/images resolve under the project subpath.
 - **Netlify / Cloudflare Pages / Vercel** — connect the repo; build command blank, publish directory `.`
 - **Any CDN / S3 / nginx** — sync the static files as-is
 
-Set the canonical domain to `maciejszuchnicki.com` and ensure HTTPS. Open Graph image lives at `assets/images/og.jpg`.
+Production canonical remains `maciejszuchnicki.com` (OG image at `assets/images/og.jpg`). Preview deploys intentionally skip CNAME.
 
 ## Content notes
 
