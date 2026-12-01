@@ -2,7 +2,7 @@
 
 PR: https://github.com/Maciejszuch/maciejszuchnicki/pull/1  
 Brief: `/cursor/stores/self/internal/apple-style-redesign.md`  
-Last updated: 2026-12-01 · **Lane 2 Apple Work/Products**
+Last updated: 2026-12-01 · **Lane 4 QA + Pages**
 
 ## Craft bar (all lanes)
 
@@ -21,7 +21,7 @@ Apple.com product-page + HIG craft on a **sterile dark** surface. Calm precision
 | **1** | Global tokens, thin frosted sticky nav, hero (Maciej photo + Apple-scale type), shared **tile** foundation, this file’s craft bar | **DONE** |
 | **2** | Work + Products tiles + logos (SelectMEP, BuildFlo, Amber, MEP Bank, stealth) | **DONE** — Apple full-width one-idea tiles |
 | **3** | LinkedIn light cards + Contact tiles | **DONE** (sibling Apple pass) |
-| **4 / QA** | Screenshots + `full-page-desktop.png` @ 1440 (reveals forced) + Pages redeploy verify | Pending after L2 |
+| **4 / QA** | Screenshots + `full-page-desktop.png` @ 1440 (reveals forced) + Pages redeploy verify | **DONE** on tip `ef84111` |
 
 **Do not rewrite** another lane’s regions without updating this file. Lane 1 owns `:root`, `.site-header` / `.mobile-nav`, `.hero*`, shared `.tile*` / `.btn` / type utilities.
 
@@ -83,8 +83,7 @@ LinkedIn head + Contact retiled — large tight headlines, centred sparse chrome
 
 ## Handoffs
 
-- Lane 4: shoot after L2 lands; redeploy Pages; verify https://maciejszuch.github.io/maciejszuchnicki/ (no CNAME).
-- Screenshots (Lane 2 draft): `/cursor/stores/self/media/lane2-*.png`
+- Lane 4 complete: screenshots under `/cursor/stores/self/media/`; live preview https://maciejszuch.github.io/maciejszuchnicki/ (no CNAME). Report: `/cursor/stores/self/internal/lane4-apple-qa-pages.md`
 
 ## Changelog
 
@@ -93,3 +92,4 @@ LinkedIn head + Contact retiled — large tight headlines, centred sparse chrome
 - **2026-12-01 — Lane 3 Apple:** LinkedIn + Contact tiles (sibling).
 - **2026-12-01 — Lane 1 Apple:** tokens + thin frost nav + Apple-scale hero + tile foundation; Lane 1 **DONE**.
 - **2026-12-01 — Lane 2 Apple:** Work + Products full-width one-idea tiles on Lane 1 foundation; badges + waitlist + logos; Lane 2 **DONE**.
+- **2026-12-01 — Lane 4 QA:** a11y/responsive/reduced-motion OK; 12 section shots + `full-page-desktop.png` @1440; Pages deploy green on `ef84111`; Lane 4 **DONE**.
